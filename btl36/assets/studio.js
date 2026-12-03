@@ -750,6 +750,14 @@
 
   /* ---------- dòng hạt chạy theo đường: êlectron, gói tin, dòng máu ---------- */
   const flowFixed = (n, d) => Number(n).toFixed(d).replace(".", ",");
+  const ringPath = (cx, cy, r, n) => {
+    const pts = [];
+    for (let i = 0; i < n; i++) {
+      const a = (i / n) * Math.PI * 2 - Math.PI / 2;
+      pts.push([cx + r * Math.cos(a), cy + r * Math.sin(a)]);
+    }
+    return pts;
+  };
   const FLOW = {
     current: {
       label: "Mô phỏng mạch điện",
@@ -789,6 +797,104 @@
           <text class="fl-cap" x="356" y="58">dòng điện</text>
           <text class="fl-cap" x="150" y="218" text-anchor="end">êlectron</text>
         </svg>`;
+      },
+      dir: -1,
+      speed: (c) => 22 + 95 * Math.sqrt(Math.max(0.01, c.U / c.R)),
+      sync(stage, c) {
+        const P = c.U * c.U / c.R, b = clamp(P / 14, 0, 1);
+        const lamp = $("[data-flamp]", stage), glow = $(".fl-glow", stage), bulb = $(".fl-bulb", stage);
+        if (lamp) lamp.textContent = fmt(P, 1) + " W";
+        if (glow) { glow.setAttribute("r", (22 + 16 * b).toFixed(1)); glow.style.opacity = (0.1 + 0.5 * b).toFixed(2); }
+        if (bulb) bulb.style.fill = `color-mix(in srgb, var(--warn) ${Math.round(12 + 70 * b)}%, var(--panel-2))`;
+      }
+    },
+    packet: {
+      label: "Mô phỏng đường đi của gói tin",
+      def: { L: 1500, R: 100, d: 1000 },
+      inputs: [
+        { k: "L", label: "Kích thước gói L", min: 500, max: 1500, step: 100, fmt: (v) => fmt(v, 0) + " byte" },
+        { k: "R", label: "Tốc độ đường truyền R", min: 10, max: 100, step: 10, fmt: (v) => fmt(v, 0) + " Mbps" },
+        { k: "d", label: "Khoảng cách d", min: 100, max: 3000, step: 100, fmt: (v) => fmt(v, 0) + " km" }
+      ],
+      outs: [
+        { k: "tx", label: "Trễ truyền L·8/R", get: (c) => flowFixed(c.L * 8 / c.R, 0) + " µs" },
+        { k: "pr", label: "Trễ lan truyền d/200", get: (c) => flowFixed(c.d / 200, 1) + " ms" },
+        { k: "rtt", label: "Trễ khứ hồi", get: (c) => flowFixed(2 * (c.d / 200 + c.L * 8 / c.R / 1000), 1) + " ms" },
+        { k: "tp", label: "Thời gian gửi 1 MB", get: (c) => flowFixed(8 / c.R, 2) + " s" }
+      ],
+      loop: [[110, 110], [370, 110], [370, 210], [110, 210]],
+      speed: (c) => 30 + 70 * Math.sqrt(c.R / 100),
+      paint() {
+        const chip = (x, y, t) => `<rect class="fl-node" x="${x}" y="${y}" width="104" height="44" rx="10"/><text class="fl-strong" x="${x + 52}" y="${y + 27}" text-anchor="middle">${t}</text>`;
+        return `<svg viewBox="0 0 480 320" role="img" aria-label="Bốn thiết bị mạng nối thành vòng; các gói tin lần lượt đi qua máy khách, switch, máy chủ và router">
+          <polyline class="fl-net" points="110,110 370,110 370,210 110,210 110,110"/>
+          <g class="fl-parts"></g>
+          ${chip(58, 88, "Máy khách")}
+          ${chip(318, 88, "Switch")}
+          ${chip(318, 188, "Máy chủ")}
+          ${chip(58, 188, "Router")}
+          <text class="fl-cap" x="240" y="290" text-anchor="middle">Mỗi chấm là một gói tin.</text>
+          <text class="fl-cap" x="240" y="306" text-anchor="middle">Đổi L, R, d để xem ba loại trễ.</text>
+        </svg>`;
+      }
+    },
+    blood: {
+      label: "Mô phỏng vòng tuần hoàn",
+      def: { HR: 70, SV: 70 },
+      inputs: [
+        { k: "HR", label: "Nhịp tim", min: 50, max: 140, step: 5, fmt: (v) => fmt(v, 0) + " lần/phút" },
+        { k: "SV", label: "Thể tích tống máu mỗi nhịp", min: 50, max: 100, step: 5, fmt: (v) => fmt(v, 0) + " mL" }
+      ],
+      outs: [
+        { k: "co", label: "Cung lượng tim HR·SV", get: (c) => flowFixed(c.HR * c.SV / 1000, 1) + " L/phút" },
+        { k: "loop", label: "Một vòng tuần hoàn (5 L)", get: (c) => flowFixed(60 * 5 / (c.HR * c.SV / 1000), 0) + " s" },
+        { k: "hour", label: "Số nhịp mỗi giờ", get: (c) => fmt(c.HR * 60, 0) },
+        { k: "day", label: "Số nhịp mỗi ngày", get: (c) => fmt(c.HR * 1440, 0) }
+      ],
+      loop: [[150, 160], [250, 60], [340, 92], [410, 170], [356, 252], [250, 282], [160, 228]],
+      speed: (c) => 25 + 85 * Math.min(1.4, c.HR * c.SV / 4900),
+      paint() {
+        return `<svg viewBox="0 0 480 320" role="img" aria-label="Sơ đồ tuần hoàn: máu từ tim lên phổi rồi về tim và xuống cơ thể, các tế bào máu chạy thành dòng">
+          <polyline class="fl-wire" points="150,160 250,60 340,92 410,170 356,252 250,282 160,228 150,160"/>
+          <g class="fl-parts"></g>
+          <path class="fl-heart" d="M118 148 c0 -17 25 -22 33 -6 c8 -16 33 -11 33 6 c0 18 -33 35 -33 35 s-33 -17 -33 -35z"/>
+          <text class="fl-strong" x="151" y="106" text-anchor="middle">Tim</text>
+          <ellipse class="fl-lung" cx="322" cy="62" rx="15" ry="24"/>
+          <ellipse class="fl-lung" cx="356" cy="62" rx="15" ry="24"/>
+          <text class="fl-strong" x="339" y="24" text-anchor="middle">Phổi</text>
+          <rect class="fl-node" x="300" y="228" width="112" height="48" rx="12"/>
+          <text class="fl-strong" x="356" y="258" text-anchor="middle">Cơ thể</text>
+          <text class="fl-cap" x="240" y="312" text-anchor="middle">Một vòng: tim–phổi–tim rồi tim–cơ thể–tim</text>
+        </svg>`;
+      }
+    },
+    orbit: {
+      label: "Mô phỏng chuyển động tròn đều",
+      def: { r: 1.5, T: 2 },
+      inputs: [
+        { k: "r", label: "Bán kính quỹ đạo r", min: 0.5, max: 3, step: 0.1, fmt: (v) => flowFixed(v, 1) + " m" },
+        { k: "T", label: "Chu kỳ T", min: 1, max: 6, step: 0.5, fmt: (v) => flowFixed(v, 1) + " s" }
+      ],
+      outs: [
+        { k: "v", label: "Tốc độ dài v = 2πr/T", get: (c) => flowFixed(2 * Math.PI * c.r / c.T, 2) + " m/s" },
+        { k: "w", label: "Tốc độ góc ω = 2π/T", get: (c) => flowFixed(2 * Math.PI / c.T, 2) + " rad/s" },
+        { k: "a", label: "Gia tốc hướng tâm v²/r", get: (c) => flowFixed(4 * Math.PI * Math.PI * c.r / (c.T * c.T), 2) + " m/s²" },
+        { k: "f", label: "Tần số f = 1/T", get: (c) => flowFixed(1 / c.T, 2) + " Hz" }
+      ],
+      loop: ringPath(240, 160, 110, 72),
+      speed: (c) => 220 / c.T,
+      paint() {
+        return `<svg viewBox="0 0 480 320" role="img" aria-label="Một chất điểm chạy đều trên đường tròn bán kính r, vận tốc luôn tiếp tuyến với quỹ đạo">
+          <circle class="fl-track" cx="240" cy="160" r="110"/>
+          <g class="fl-parts"></g>
+          <line class="fl-ray" x1="240" y1="160" x2="350" y2="160"/>
+          <text class="fl-cap" x="300" y="152" text-anchor="middle">r</text>
+          <circle cx="240" cy="160" r="3.5" fill="var(--text)"/>
+          <path class="fl-arrow" d="M350 126 l-7 13 14 0z"/>
+          <text class="fl-cap" x="366" y="130">v</text>
+          <text class="fl-cap" x="240" y="288" text-anchor="middle">Chấm chạy hết một vòng trong chu kỳ T.</text>
+          <text class="fl-cap" x="240" y="304" text-anchor="middle">Tốc độ dài không đổi, hướng vận tốc luôn đổi.</text>
+        </svg>`;
       }
     }
   };
@@ -817,8 +923,9 @@
     $$("[data-flow]", main).forEach((box) => {
       const kind = FLOW[box.dataset.flow];
       if (!kind) return;
-      let cfg = Object.assign({}, kind.def);
-      try { cfg = Object.assign(cfg, JSON.parse(box.dataset.cfg || "{}")); } catch (err) { /* giữ mặc định */ }
+      let base = Object.assign({}, kind.def);
+      try { base = Object.assign(base, JSON.parse(box.dataset.cfg || "{}")); } catch (err) { /* giữ mặc định */ }
+      let cfg = Object.assign({}, base);
       const stage = $(".btl-flow-stage", box);
       if (!stage) return;
       stage.innerHTML = kind.paint(cfg);
@@ -844,15 +951,12 @@
       const nodes = [];
       for (let i = 0; i < N; i++) {
         const el = document.createElementNS("http://www.w3.org/2000/svg", "circle");
-        el.setAttribute("class", "fl-e");
+        el.setAttribute("class", "fl-e" + (kind.nodeClass ? " " + kind.nodeClass : ""));
         el.setAttribute("r", (2.1 + rnd() * 1.3).toFixed(1));
         el.setAttribute("opacity", (0.5 + rnd() * 0.45).toFixed(2));
         parts.appendChild(el);
         nodes.push({ el, s: (i / N) * total + rnd() * 2 });
       }
-      const lamp = $("[data-flamp]", stage);
-      const glow = $(".fl-glow", stage);
-      const bulb = $(".fl-bulb", stage);
       const inputs = $$("input[data-fin]", box);
       const buttons = { pause: $("[data-fpause]", box), reset: $("[data-freset]", box), time: $("[data-ftime]", box) };
       let run = !reduce, ts = 1;
@@ -860,10 +964,7 @@
         inputs.forEach((inp) => { cfg[inp.dataset.fin] = Number(inp.value); });
         kind.inputs.forEach((inp) => { const lab = $('[data-flabel="' + inp.k + '"]', box); if (lab) lab.textContent = inp.fmt(cfg[inp.k]); });
         kind.outs.forEach((o) => { const el = $('[data-fout="' + o.k + '"]', box); if (el) el.textContent = o.get(cfg); });
-        const P = cfg.U * cfg.U / cfg.R, b = clamp(P / 14, 0, 1);
-        if (lamp) lamp.textContent = fmt(P, 1) + " W";
-        if (glow) { glow.setAttribute("r", (22 + 16 * b).toFixed(1)); glow.style.opacity = (0.1 + 0.5 * b).toFixed(2); }
-        if (bulb) bulb.style.fill = `color-mix(in srgb, var(--warn) ${Math.round(12 + 70 * b)}%, var(--panel-2))`;
+        if (kind.sync) kind.sync(stage, cfg);
       };
       const place = () => {
         nodes.forEach((p) => {
@@ -873,7 +974,7 @@
         });
       };
       const reset = () => {
-        cfg = Object.assign({}, kind.def);
+        cfg = Object.assign({}, base);
         inputs.forEach((inp) => { inp.value = cfg[inp.dataset.fin]; });
         nodes.forEach((p, i) => { p.s = (i / N) * total + (i % 3) * 0.7; });
         ts = 1; run = !reduce;
@@ -893,9 +994,9 @@
         const dt = last ? Math.min(0.05, (now - last) / 1000) : 0;
         last = now;
         if (run) {
-          const I = cfg.U / cfg.R;
-          const speed = 22 + 95 * Math.sqrt(Math.max(0.01, I));
-          nodes.forEach((p) => { p.s -= speed * ts * dt; });
+          const speed = kind.speed ? kind.speed(cfg) : 40;
+          const dir = kind.dir === -1 ? -1 : 1;
+          nodes.forEach((p) => { p.s += dir * speed * ts * dt; });
           place();
         }
         requestAnimationFrame(tick);

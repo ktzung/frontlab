@@ -737,6 +737,12 @@ body[data-theme="dark"] .btl-space-hint { background: color-mix(in srgb, #eaf0f8
 .btl-flow-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .btl-flow-btn { padding: 7px 11px; font-size: 12px; }
 .fl-wire { fill: none; stroke: var(--line-strong); stroke-width: 6; stroke-linejoin: round; }
+.fl-net { fill: none; stroke: var(--line-strong); stroke-width: 3; stroke-dasharray: 6 6; stroke-linejoin: round; }
+.fl-track { fill: none; stroke: var(--line-strong); stroke-width: 4; }
+.fl-node { fill: var(--panel-2); stroke: var(--line-strong); stroke-width: 2; }
+.fl-heart { fill: color-mix(in srgb, var(--a) 20%, var(--panel-2)); stroke: var(--a); stroke-width: 2; }
+.fl-lung { fill: var(--panel-2); stroke: var(--line-strong); stroke-width: 2; }
+.fl-ray { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 4 4; }
 .fl-parts { pointer-events: none; }
 .fl-e { fill: var(--a); }
 .fl-mask { fill: var(--panel-2); }
