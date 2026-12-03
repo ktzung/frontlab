@@ -748,6 +748,162 @@
     });
   }
 
+  /* ---------- dòng hạt chạy theo đường: êlectron, gói tin, dòng máu ---------- */
+  const flowFixed = (n, d) => Number(n).toFixed(d).replace(".", ",");
+  const FLOW = {
+    current: {
+      label: "Mô phỏng mạch điện",
+      def: { U: 6, R: 10 },
+      inputs: [
+        { k: "U", label: "Hiệu điện thế U", min: 1.5, max: 12, step: 0.5, fmt: (v) => fmt(v, 1) + " V" },
+        { k: "R", label: "Điện trở R", min: 2, max: 20, step: 1, fmt: (v) => fmt(v, 0) + " Ω" }
+      ],
+      outs: [
+        { k: "I", label: "Cường độ I = U/R", get: (c) => flowFixed(c.U / c.R, 2) + " A" },
+        { k: "P", label: "Công suất P = U·I", get: (c) => fmt(c.U * c.U / c.R, 1) + " W" },
+        { k: "Q", label: "Nhiệt tỏa trong 1 phút", get: (c) => fmt(60 * c.U * c.U / c.R, 0) + " J" },
+        { k: "vd", label: "Tốc độ trôi êlectron", get: (c) => flowFixed(0.1 * c.U / c.R, 2) + " mm/s" }
+      ],
+      loop: [[100, 80], [390, 80], [390, 240], [100, 240]],
+      paint(c) {
+        const P = c.U * c.U / c.R, b = clamp(P / 14, 0, 1);
+        const glowR = 22 + 16 * b, glowO = 0.1 + 0.5 * b;
+        const bulbFill = `color-mix(in srgb, var(--warn) ${Math.round(12 + 70 * b)}%, var(--panel-2))`;
+        return `<svg viewBox="0 0 480 320" role="img" aria-label="Mạch điện kín gồm pin, bóng đèn và dây dẫn, các êlectron chạy thành dòng">
+          <path class="fl-wire" d="M100 80 H390 V240 H100 Z"/>
+          <g class="fl-parts"></g>
+          <rect class="fl-mask" x="84" y="142" width="32" height="36"/>
+          <g class="fl-batt"><line x1="88" y1="152" x2="112" y2="152"/><line x1="94" y1="166" x2="106" y2="166" stroke-width="6"/></g>
+          <text class="fl-strong" x="78" y="147" text-anchor="end">+</text>
+          <text class="fl-strong" x="78" y="175" text-anchor="end">−</text>
+          <text class="fl-cap" x="62" y="166" text-anchor="end">Pin ${fmt(c.U, 1)} V</text>
+          <circle class="fl-glow" cx="245" cy="80" r="${glowR.toFixed(1)}" style="opacity:${glowO.toFixed(2)}"/>
+          <circle class="fl-mask" cx="245" cy="80" r="25"/>
+          <circle class="fl-bulb" cx="245" cy="80" r="19" style="fill:${bulbFill}"/>
+          <path class="fl-fil" d="M245 64 v32 M229 80 h32"/>
+          <text class="fl-strong" data-flamp x="245" y="34" text-anchor="middle">${fmt(P, 1)} W</text>
+          <text class="fl-cap" x="245" y="116" text-anchor="middle">Đèn R = ${fmt(c.R, 0)} Ω</text>
+          <text class="fl-cap" x="245" y="300" text-anchor="middle">Chiều dòng điện quy ước: ngược chiều êlectron</text>
+          <path class="fl-arrow" d="M330 62 l12 9 -12 9z"/>
+          <path class="fl-arrow" d="M158 231 l-12 9 12 9z"/>
+          <text class="fl-cap" x="356" y="58">dòng điện</text>
+          <text class="fl-cap" x="150" y="218" text-anchor="end">êlectron</text>
+        </svg>`;
+      }
+    }
+  };
+
+  function teachFlow(w) {
+    const kind = FLOW[w.kind];
+    if (!kind) return "";
+    const cfg = Object.assign({}, kind.def, w.p || {});
+    return `<section class="btl-world btl-flow" data-flow="${esc(w.kind)}" data-cfg="${esc(JSON.stringify(cfg))}">
+      <div class="btl-world-head"><div class="btl-teach-kicker">MÔ PHỎNG TƯƠNG TÁC</div><h2>${rich(w.title)}</h2></div>
+      <div class="btl-world-grid">
+        <div class="btl-world-stage btl-flow-stage"></div>
+        <div class="btl-world-side">
+          <p>${rich(w.story)}</p>
+          <div class="btl-world-readout">${kind.outs.map((o) => `<div><span>${esc(o.label)}</span><b data-fout="${o.k}">—</b></div>`).join("")}</div>
+          ${kind.inputs.map((inp) => `<label class="btl-world-slider"><span>${esc(inp.label)}</span><b data-flabel="${inp.k}">—</b><input type="range" data-fin="${inp.k}" min="${inp.min}" max="${inp.max}" step="${inp.step}" value="${cfg[inp.k]}" aria-label="${esc(inp.label)}"></label>`).join("")}
+          <div class="btl-flow-btns"><button type="button" class="btl-btn ghost btl-flow-btn" data-fpause>Tạm dừng</button><button type="button" class="btl-btn ghost btl-flow-btn" data-freset>Đặt lại</button><button type="button" class="btl-btn ghost btl-flow-btn" data-ftime>1×</button></div>
+          ${w.ask ? `<p class="btl-world-ask">${rich(w.ask)}</p>` : ""}
+        </div>
+      </div>
+    </section>`;
+  }
+
+  function bindFlows(main) {
+    const reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    $$("[data-flow]", main).forEach((box) => {
+      const kind = FLOW[box.dataset.flow];
+      if (!kind) return;
+      let cfg = Object.assign({}, kind.def);
+      try { cfg = Object.assign(cfg, JSON.parse(box.dataset.cfg || "{}")); } catch (err) { /* giữ mặc định */ }
+      const stage = $(".btl-flow-stage", box);
+      if (!stage) return;
+      stage.innerHTML = kind.paint(cfg);
+      const parts = $(".fl-parts", stage);
+      const pts = kind.loop;
+      const segs = [];
+      let total = 0;
+      for (let i = 0; i < pts.length; i++) {
+        const a = pts[i], b = pts[(i + 1) % pts.length];
+        const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
+        segs.push({ a, b, len, acc: total });
+        total += len;
+      }
+      const pointAt = (s) => {
+        s = ((s % total) + total) % total;
+        const seg = segs.find((g) => s <= g.acc + g.len) || segs[segs.length - 1];
+        const t = Math.min(1, (s - seg.acc) / seg.len);
+        return [seg.a[0] + (seg.b[0] - seg.a[0]) * t, seg.a[1] + (seg.b[1] - seg.a[1]) * t];
+      };
+      let seed = 20261203;
+      const rnd = () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296;
+      const N = 30;
+      const nodes = [];
+      for (let i = 0; i < N; i++) {
+        const el = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        el.setAttribute("class", "fl-e");
+        el.setAttribute("r", (2.1 + rnd() * 1.3).toFixed(1));
+        el.setAttribute("opacity", (0.5 + rnd() * 0.45).toFixed(2));
+        parts.appendChild(el);
+        nodes.push({ el, s: (i / N) * total + rnd() * 2 });
+      }
+      const lamp = $("[data-flamp]", stage);
+      const glow = $(".fl-glow", stage);
+      const bulb = $(".fl-bulb", stage);
+      const inputs = $$("input[data-fin]", box);
+      const buttons = { pause: $("[data-fpause]", box), reset: $("[data-freset]", box), time: $("[data-ftime]", box) };
+      let run = !reduce, ts = 1;
+      const sync = () => {
+        inputs.forEach((inp) => { cfg[inp.dataset.fin] = Number(inp.value); });
+        kind.inputs.forEach((inp) => { const lab = $('[data-flabel="' + inp.k + '"]', box); if (lab) lab.textContent = inp.fmt(cfg[inp.k]); });
+        kind.outs.forEach((o) => { const el = $('[data-fout="' + o.k + '"]', box); if (el) el.textContent = o.get(cfg); });
+        const P = cfg.U * cfg.U / cfg.R, b = clamp(P / 14, 0, 1);
+        if (lamp) lamp.textContent = fmt(P, 1) + " W";
+        if (glow) { glow.setAttribute("r", (22 + 16 * b).toFixed(1)); glow.style.opacity = (0.1 + 0.5 * b).toFixed(2); }
+        if (bulb) bulb.style.fill = `color-mix(in srgb, var(--warn) ${Math.round(12 + 70 * b)}%, var(--panel-2))`;
+      };
+      const place = () => {
+        nodes.forEach((p) => {
+          const xy = pointAt(p.s);
+          p.el.setAttribute("cx", xy[0].toFixed(1));
+          p.el.setAttribute("cy", xy[1].toFixed(1));
+        });
+      };
+      const reset = () => {
+        cfg = Object.assign({}, kind.def);
+        inputs.forEach((inp) => { inp.value = cfg[inp.dataset.fin]; });
+        nodes.forEach((p, i) => { p.s = (i / N) * total + (i % 3) * 0.7; });
+        ts = 1; run = !reduce;
+        if (buttons.time) buttons.time.textContent = "1×";
+        if (buttons.pause) buttons.pause.textContent = run ? "Tạm dừng" : "Tiếp tục";
+        sync(); place();
+      };
+      inputs.forEach((inp) => inp.addEventListener("input", sync));
+      if (buttons.pause) buttons.pause.addEventListener("click", () => { run = !run; buttons.pause.textContent = run ? "Tạm dừng" : "Tiếp tục"; });
+      if (buttons.reset) buttons.reset.addEventListener("click", reset);
+      if (buttons.time) buttons.time.addEventListener("click", () => { ts = ts === 1 ? 2 : ts === 2 ? 0.5 : 1; buttons.time.textContent = ts + "×"; });
+      if (reduce && buttons.pause) buttons.pause.textContent = "Chạy mô phỏng";
+      sync(); place();
+      let last = 0;
+      const tick = (now) => {
+        if (!box.isConnected) return;
+        const dt = last ? Math.min(0.05, (now - last) / 1000) : 0;
+        last = now;
+        if (run) {
+          const I = cfg.U / cfg.R;
+          const speed = 22 + 95 * Math.sqrt(Math.max(0.01, I));
+          nodes.forEach((p) => { p.s -= speed * ts * dt; });
+          place();
+        }
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+  }
+
   function teachArticle(l) {
     const t = l.teach;
     let checkTotal = 0;
@@ -755,6 +911,7 @@
       let blocks = "";
       (sec.paragraphs || []).forEach((p) => { blocks += `<p>${rich(p)}</p>`; });
       if (sec.figure) blocks += teachFigure(sec.figure);
+      if (sec.flow) blocks += teachFlow(sec.flow);
       if (sec.formula) blocks += `<div class="btl-formula">${esc(sec.formula)}</div>`;
       if (sec.table) blocks += teachTable(sec.table);
       if (sec.example) blocks += teachExample(sec.example);
@@ -773,6 +930,7 @@
   function bindTeach(main, l) {
     const t = l.teach;
     bindWorlds(main);
+    bindFlows(main);
     const map = {};
     (t.sections || []).forEach((sec, si) => (sec.checks || []).forEach((c, ci) => { map[l.id + ":" + si + ":" + ci] = c; }));
     $$("[data-checkbox]", main).forEach((box) => {

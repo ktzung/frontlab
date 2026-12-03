@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-12-03",
+  "method": "Đối chiếu trang dilum.dev (/handcrafted, /threejs, /webgl, /svg, /data-visualizations) với GitHub org dilums và CodePen codesandbox.",
+  "references": [
+    {
+      "demo": "Jet Engine Airflow",
+      "demo_url": "https://codepen.io/dilums/pen/vYXPwpr",
+      "repo": "jet-engine-threejs",
+      "repo_url": "https://github.com/dilums/jet-engine-threejs",
+      "license": "MIT",
+      "source_verified": true,
+      "note": "Cùng tác giả; repo chứa shader hạt và đường cong."
+    },
+    {
+      "demo": "DNA Structure 3D",
+      "demo_url": "https://codepen.io/dilums/pen/pooQZrg",
+      "repo": "dna-structure-animation-3d",
+      "repo_url": "https://github.com/dilums/dna-structure-animation-3d",
+      "license": "MIT",
+      "source_verified": true,
+      "note": "Xoắn kép tham số, rungs mỗi 36 độ."
+    },
+    {
+      "demo": "Solar System",
+      "demo_url": "https://codesandbox.io/s/2-5-5bib2",
+      "repo": "animated-solar-system-with-react-three-fiber",
+      "repo_url": "https://github.com/dilums/animated-solar-system-with-react-three-fiber",
+      "license": "MIT",
+      "source_verified": true,
+      "note": "Quỹ đạo ellipse bằng sin/cos, useFrame."
+    },
+    {
+      "demo": "Cannon Dominos",
+      "demo_url": "https://codepen.io/dilums/pen/0007w",
+      "repo": "r3f-cannon-dominos",
+      "repo_url": "https://github.com/dilums/r3f-cannon-dominos",
+      "license": "MIT",
+      "source_verified": true,
+      "note": "useBox/useSphere/usePlane của @react-three/cannon."
+    },
+    {
+      "demo": "Cannon Basic Objects",
+      "demo_url": "https://codepen.io/dilums/pen/nf3lz",
+      "repo": "r3f-cannon-basic-objects",
+      "repo_url": "https://github.com/dilums/r3f-cannon-basic-objects",
+      "license": "MIT",
+      "source_verified": true
+    },
+    {
+      "demo": "Rubik's Cube",
+      "demo_url": "https://codepen.io/dilums/pen/ExVQmNB",
+      "repo": "rubiks-cube-threejs",
+      "repo_url": "https://github.com/dilums/rubiks-cube-threejs",
+      "license": "MIT",
+      "source_verified": true,
+      "note": "Xoay lớp bằng group + world quaternion."
+    },
+    {
+      "demo": "Delaunay Triangulation Scenery",
+      "demo_url": "https://codepen.io/dilums/pen/JjRxvGY",
+      "repo": "delaunay-triangulation-scenery",
+      "repo_url": "https://github.com/dilums/delaunay-triangulation-scenery",
+      "license": "MIT",
+      "source_verified": true,
+      "note": "d3.Delaunay + tô màu ngẫu nhiên có bảng màu."
+    },
+    {
+      "demo": "3D Munsell Color System",
+      "demo_url": "https://codepen.io/dilums/pen/wvaeMwz",
+      "repo": "3d-munsell-color-system",
+      "repo_url": "https://github.com/dilums/3d-munsell-color-system",
+      "license": "MIT",
+      "source_verified": true,
+      "note": "Xấp xỉ HSL, cung extrude xếp tầng theo value."
+    },
+    {
+      "demo": "Animated Periodic Table",
+      "demo_url": "https://codepen.io/dilums/pen/oNzyeEv",
+      "repo": "animated-periodic-table",
+      "repo_url": "https://github.com/dilums/animated-periodic-table",
+      "license": "MIT",
+      "source_verified": true
+    },
+    {
+      "demo": "Force-Directed Graph",
+      "demo_url": "https://codesandbox.io/s/tt436",
+      "repo": "force-directed-graph",
+      "repo_url": "https://github.com/dilums/force-directed-graph",
+      "license": "MIT",
+      "source_verified": true
+    },
+    {
+      "demo": "Van Allen Belts and Auroras",
+      "demo_url": "https://codepen.io/dilums/pen/yLVBYyw",
+      "repo": "van-allen-belts-auroras",
+      "repo_url": "https://github.com/dilums/van-allen-belts-auroras",
+      "license": "MIT",
+      "source_verified": true,
+      "note": "GSAP MotionPath theo path SVG."
+    },
+    {
+      "demo": "Wildfire",
+      "demo_url": "https://codepen.io/dilums/pen/mdOKpMp",
+      "repo": "wildfire",
+      "repo_url": "https://github.com/dilums/wildfire",
+      "license": "MIT",
+      "source_verified": true,
+      "note": "Shader fbm + time uniform."
+    },
+    {
+      "demo": "3D Timeline Concept",
+      "demo_url": "https://codepen.io/dilums/pen/BaoxrLJ",
+      "repo": "3d-timeline-concept",
+      "repo_url": "https://github.com/dilums/3d-timeline-concept",
+      "license": "MIT",
+      "source_verified": true,
+      "note": "CSS3DRenderer, thẻ ngày xếp lưới."
+    },
+    {
+      "demo": "Dolphins at Dawn",
+      "demo_url": "https://codepen.io/dilums/pen/bGqpNop",
+      "repo": "dolphins-at-dawn",
+      "repo_url": "https://github.com/dilums/dolphins-at-dawn",
+      "license": "MIT",
+      "source_verified": true
+    },
+    {
+      "demo": "Lost at Sea",
+      "demo_url": "https://codepen.io/dilums/pen/LYWqxMN",
+      "repo": "lost-at-sea",
+      "repo_url": "https://github.com/dilums/lost-at-sea",
+      "license": "MIT",
+      "source_verified": true
+    },
+    {
+      "demo": "Valentine's",
+      "demo_url": "https://codepen.io/dilums/pen/OJbWoeL",
+      "repo": "valentines-threejs",
+      "repo_url": "https://github.com/dilums/valentines-threejs",
+      "license": "MIT",
+      "source_verified": true
+    },
+    {
+      "demo": "Remix Data Visualizations (live)",
+      "demo_url": "https://remix-data-visualizations.vercel.app/",
+      "repo": "remix-data-visualizations",
+      "repo_url": "https://github.com/dilums/remix-data-visualizations",
+      "license": "MIT",
+      "source_verified": true
+    }
+  ],
+  "unavailable": [
+    {
+      "demo": "Spotify Misfit visual",
+      "url": "https://codepen.io/dilums/pen/KKWKdxR",
+      "note": "Có demo, chưa tìm thấy repo riêng trong 116 repo; chỉ dùng quan sát."
+    },
+    {
+      "demo": "Circular Monopoly Board",
+      "url": "https://codepen.io/dilums/pen/vYYrxpd",
+      "note": "Chưa xác định repo riêng."
+    }
+  ]
+}

@@ -733,6 +733,20 @@ body[data-theme="dark"] .btl-space-hint { background: color-mix(in srgb, #eaf0f8
 .wt-wall { fill: var(--ink); opacity: .8; }
 .wt-lawn { fill: color-mix(in srgb, var(--a) 14%, var(--panel)); stroke: var(--a); stroke-width: 2; }
 .wt-strip { fill: var(--a); opacity: .18; stroke: var(--a); stroke-width: .8; }
+/* dòng hạt theo đường: êlectron, gói tin, dòng chảy */
+.btl-flow-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.btl-flow-btn { padding: 7px 11px; font-size: 12px; }
+.fl-wire { fill: none; stroke: var(--line-strong); stroke-width: 6; stroke-linejoin: round; }
+.fl-parts { pointer-events: none; }
+.fl-e { fill: var(--a); }
+.fl-mask { fill: var(--panel-2); }
+.fl-batt line { stroke: var(--text); stroke-width: 3; stroke-linecap: round; }
+.fl-glow { fill: var(--warn); }
+.fl-bulb { stroke: var(--line-strong); stroke-width: 2; }
+.fl-fil { stroke: var(--line-strong); stroke-width: 2; }
+.fl-arrow { fill: var(--a2); }
+.fl-strong { font-family: var(--font-mono); font-size: 12px; font-weight: 700; fill: var(--text); }
+.fl-cap { font-family: var(--font-mono); font-size: 10.5px; fill: var(--muted); }
 @media (max-width: 760px) {
   .btl-world { padding: 16px; }
   .btl-world-grid { grid-template-columns: 1fr; }

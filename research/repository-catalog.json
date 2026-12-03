@@ -1,0 +1,3521 @@
+{
+  "generated_at": "2026-12-03",
+  "source": "GitHub API via gh CLI, account ktzung",
+  "owner": "dilums",
+  "totals": {
+    "repos": 116,
+    "tier_a": 23,
+    "tier_b": 26,
+    "tier_c": 66,
+    "excluded": 1,
+    "mit": 77,
+    "unknown_license": 38
+  },
+  "notes": [
+    "Điểm ưu tiên 0-100 theo thang của master prompt; điểm của Tier A dựa trên đọc mã nguồn, điểm còn lại là heuristic và chưa audit.",
+    "Không suy đoán giấy phép khi GitHub API trả rỗng; mọi repo không có LICENSE được đánh Unknown.",
+    "Site dilum.dev ghi 'All rights reserved' ở chân trang, trong khi phần lớn repo có LICENSE MIT; chỉ dùng mã theo MIT kèm thông báo bản quyền."
+  ],
+  "repositories": [
+    {
+      "id": "jet-engine-threejs",
+      "name": "jet-engine-threejs",
+      "url": "https://github.com/dilums/jet-engine-threejs",
+      "description": "Three.js animation that visualizes the airflow of a jet engine",
+      "language": "JavaScript",
+      "stars": 4,
+      "pushedAt": "2023-03-26T02:47:21Z",
+      "updated": "2023-03-26",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "b8601913ee2d524bac3d21758a9ca3c77818bfa5",
+      "homepage": "https://jet-engine-air-flow.netlify.app",
+      "topics": [
+        {
+          "name": "animation"
+        },
+        {
+          "name": "threejs"
+        },
+        {
+          "name": "visualization"
+        }
+      ],
+      "capability_groups": [
+        "particle-systems-gpu",
+        "path-animation",
+        "shader-effects"
+      ],
+      "priority_score": 92,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "remix-data-visualizations",
+      "name": "remix-data-visualizations",
+      "url": "https://github.com/dilums/remix-data-visualizations",
+      "description": "How to use remix-run dynamic routing with chart animations",
+      "language": "TypeScript",
+      "stars": 26,
+      "pushedAt": "2023-03-29T02:20:16Z",
+      "updated": "2023-03-29",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "1b57c8fa40ad64fe0f39fe37b758619e5c5a744b",
+      "homepage": "https://remix-data-visualizations.vercel.app",
+      "topics": [
+        {
+          "name": "data-visualization"
+        },
+        {
+          "name": "reactjs"
+        },
+        {
+          "name": "remix-run"
+        },
+        {
+          "name": "ssr"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg",
+        "interaction-dashboard"
+      ],
+      "priority_score": 88,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "animated-solar-system-with-react-three-fiber",
+      "name": "animated-solar-system-with-react-three-fiber",
+      "url": "https://github.com/dilums/animated-solar-system-with-react-three-fiber",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2023-03-28T14:36:24Z",
+      "updated": "2023-03-28",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "67518d1f5c1fe52ba3cdf5596969fea9bc9912be",
+      "homepage": "https://codesandbox.io/s/animated-solarsystem-with-react-three-fiber-2-5-5bib2",
+      "topics": [],
+      "capability_groups": [
+        "hierarchical-animation",
+        "scene-setup",
+        "interaction-picking"
+      ],
+      "priority_score": 88,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "dna-structure-animation-3d",
+      "name": "dna-structure-animation-3d",
+      "url": "https://github.com/dilums/dna-structure-animation-3d",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-18T13:04:09Z",
+      "updated": "2023-03-18",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "6acd2aed1538a48296ae4d3973a2244f2d5579f3",
+      "homepage": "https://dilums.github.io/dna-structure-animation-3d/",
+      "topics": [
+        {
+          "name": "animation"
+        },
+        {
+          "name": "threejs"
+        }
+      ],
+      "capability_groups": [
+        "parametric-geometry",
+        "instancing-points"
+      ],
+      "priority_score": 86,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "force-directed-graph",
+      "name": "force-directed-graph",
+      "url": "https://github.com/dilums/force-directed-graph",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-28T14:45:12Z",
+      "updated": "2023-03-28",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "bf072d7149d6e9c2bfedd0a30a901bb7000b00b4",
+      "homepage": "https://codesandbox.io/s/force-directed-graph-tt436",
+      "topics": [],
+      "capability_groups": [
+        "data-visualization-svg",
+        "graph-simulation"
+      ],
+      "priority_score": 85,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "rubiks-cube-threejs",
+      "name": "rubiks-cube-threejs",
+      "url": "https://github.com/dilums/rubiks-cube-threejs",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-21T06:45:11Z",
+      "updated": "2023-03-21",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "9137013dafcb93130b62543742df619f354474d2",
+      "homepage": "https://dilums.github.io/rubiks-cube-threejs/",
+      "topics": [],
+      "capability_groups": [
+        "hierarchical-animation",
+        "transform-rigging"
+      ],
+      "priority_score": 84,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "3d-munsell-color-system",
+      "name": "3d-munsell-color-system",
+      "url": "https://github.com/dilums/3d-munsell-color-system",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2023-03-20T14:51:25Z",
+      "updated": "2023-03-20",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "1538a5511ad2015eb16435dc1f494cb22c326043",
+      "homepage": "https://dilums.github.io/3d-munsell-color-system/",
+      "topics": [],
+      "capability_groups": [
+        "parametric-geometry",
+        "materials-shading",
+        "data-mapping"
+      ],
+      "priority_score": 84,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "delaunay-triangulation-scenery",
+      "name": "delaunay-triangulation-scenery",
+      "url": "https://github.com/dilums/delaunay-triangulation-scenery",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-24T12:50:39Z",
+      "updated": "2023-03-24",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "c5b6d492d75112c7866b17faa0b47b0a36e91129",
+      "homepage": "https://dilums.github.io/delaunay-triangulation-scenery/",
+      "topics": [],
+      "capability_groups": [
+        "computational-geometry",
+        "data-visualization-svg"
+      ],
+      "priority_score": 83,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "r3f-cannon-dominos",
+      "name": "r3f-cannon-dominos",
+      "url": "https://github.com/dilums/r3f-cannon-dominos",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-28T14:50:29Z",
+      "updated": "2023-03-28",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "781e6800188836c905de5bcf65d0572bc2af6a26",
+      "homepage": "https://codesandbox.io/s/r3f-cannon-dominos-0007w",
+      "topics": [],
+      "capability_groups": [
+        "physics-simulation"
+      ],
+      "priority_score": 82,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "animated-periodic-table",
+      "name": "animated-periodic-table",
+      "url": "https://github.com/dilums/animated-periodic-table",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 2,
+      "pushedAt": "2023-03-23T14:52:39Z",
+      "updated": "2023-03-23",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "4a122495afcd6bbd4b2912f63dfda541ae3f90d8",
+      "homepage": "https://dilums.github.io/animated-periodic-table/",
+      "topics": [],
+      "capability_groups": [
+        "data-visualization-svg",
+        "chart-layout",
+        "interaction-picking"
+      ],
+      "priority_score": 82,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "3d-timeline-concept",
+      "name": "3d-timeline-concept",
+      "url": "https://github.com/dilums/3d-timeline-concept",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 3,
+      "pushedAt": "2023-03-21T06:53:14Z",
+      "updated": "2023-03-21",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "3eade981b227aafeefb3fede7889bc41e9388b9e",
+      "homepage": "https://dilums.github.io/3d-timeline-concept/",
+      "topics": [],
+      "capability_groups": [
+        "timeline-storytelling",
+        "chart-layout",
+        "css3d"
+      ],
+      "priority_score": 81,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "dolphins-at-dawn",
+      "name": "dolphins-at-dawn",
+      "url": "https://github.com/dilums/dolphins-at-dawn",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-25T05:30:39Z",
+      "updated": "2023-03-25",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "2dc27488eed951ddaf64438e8e248b3b94b1b649",
+      "homepage": "https://codepen.io/dilums/live/bGqpNop",
+      "topics": [],
+      "capability_groups": [
+        "shader-effects",
+        "particle-systems-gpu",
+        "scene-setup"
+      ],
+      "priority_score": 80,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "van-allen-belts-auroras",
+      "name": "van-allen-belts-auroras",
+      "url": "https://github.com/dilums/van-allen-belts-auroras",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2023-03-24T12:54:40Z",
+      "updated": "2023-03-24",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "94fcad576ddf633c79a06d52a03cc0c4ddf50638",
+      "homepage": "https://dilums.github.io/van-allen-belts-auroras/",
+      "topics": [],
+      "capability_groups": [
+        "svg-path-animation",
+        "shader-effects",
+        "timeline-storytelling"
+      ],
+      "priority_score": 80,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "lost-at-sea",
+      "name": "lost-at-sea",
+      "url": "https://github.com/dilums/lost-at-sea",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2023-03-25T05:34:49Z",
+      "updated": "2023-03-25",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "1f60b21ff1c6dccaea661572f3b20e7dd9ade073",
+      "homepage": "https://dilums.github.io/lost-at-sea/",
+      "topics": [],
+      "capability_groups": [
+        "shader-effects",
+        "scene-setup"
+      ],
+      "priority_score": 78,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "wildfire",
+      "name": "wildfire",
+      "url": "https://github.com/dilums/wildfire",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2023-03-24T12:57:35Z",
+      "updated": "2023-03-24",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "b4105b75f6af5e931479c17a3a438b03f1433517",
+      "homepage": "https://dilums.github.io/wildfire/",
+      "topics": [],
+      "capability_groups": [
+        "shader-effects",
+        "noise-procedural"
+      ],
+      "priority_score": 78,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "interactive-remix-routing",
+      "name": "interactive-remix-routing",
+      "url": "https://github.com/dilums/interactive-remix-routing",
+      "description": "Interactive app to demonstrate how routing works in Remix",
+      "language": "TypeScript",
+      "stars": 119,
+      "pushedAt": "2023-10-11T13:26:22Z",
+      "updated": "2023-10-11",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "7a42e0b4305c1e50da781430239f103de65d1c3e",
+      "homepage": "https://remix-routing-demo.netlify.app/",
+      "topics": [
+        {
+          "name": "remix"
+        },
+        {
+          "name": "remix-run"
+        },
+        {
+          "name": "react"
+        }
+      ],
+      "capability_groups": [
+        "ui-animation-transitions"
+      ],
+      "priority_score": 76,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "valentines-threejs",
+      "name": "valentines-threejs",
+      "url": "https://github.com/dilums/valentines-threejs",
+      "description": "Hearts animation with Three.js",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2023-03-25T05:43:32Z",
+      "updated": "2023-03-25",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "76870962797948d42ff3807069bd9faa0b4c6fbe",
+      "homepage": "https://dilums-threejs-valentines.netlify.app",
+      "topics": [
+        {
+          "name": "animation"
+        },
+        {
+          "name": "threejs"
+        }
+      ],
+      "capability_groups": [
+        "particle-systems-gpu",
+        "scene-setup"
+      ],
+      "priority_score": 76,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "r3f-cannon-basic-objects",
+      "name": "r3f-cannon-basic-objects",
+      "url": "https://github.com/dilums/r3f-cannon-basic-objects",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2023-03-28T14:47:45Z",
+      "updated": "2023-03-28",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "9ae79bd630aad67ef4868c83ce3e263d742d706c",
+      "homepage": "https://codesandbox.io/s/r3f-cannon-basic-objects-nf3lz",
+      "topics": [],
+      "capability_groups": [
+        "physics-simulation"
+      ],
+      "priority_score": 74,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "spells-and-potions",
+      "name": "spells-and-potions",
+      "url": "https://github.com/dilums/spells-and-potions",
+      "description": "Magical scenery generation with three.js without using any models",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2023-03-26T02:55:32Z",
+      "updated": "2023-03-26",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "0d876450a88ed2bff77ee11414b3438cf51a4761",
+      "homepage": "https://spells-and-potions.netlify.app",
+      "topics": [
+        {
+          "name": "3d"
+        },
+        {
+          "name": "generative-art"
+        },
+        {
+          "name": "threejs"
+        }
+      ],
+      "capability_groups": [
+        "materials-shading",
+        "interaction-picking"
+      ],
+      "priority_score": 74,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "perlin-noise-3d-color",
+      "name": "perlin-noise-3d-color",
+      "url": "https://github.com/dilums/perlin-noise-3d-color",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-23T14:40:32Z",
+      "updated": "2023-03-23",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "3c0d8a2556fa808581c98d6b10cc3ad40f442656",
+      "homepage": "https://dilums.github.io/perlin-noise-3d-color/",
+      "topics": [],
+      "capability_groups": [
+        "noise-procedural",
+        "shader-effects"
+      ],
+      "priority_score": 74,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "perlin-noise-3d-structure-b-w",
+      "name": "perlin-noise-3d-structure-b-w",
+      "url": "https://github.com/dilums/perlin-noise-3d-structure-b-w",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-23T14:37:06Z",
+      "updated": "2023-03-23",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "90ec085472e44ac8e86500792eacc283a515ba94",
+      "homepage": "https://dilums.github.io/perlin-noise-3d-structure-b-w/",
+      "topics": [],
+      "capability_groups": [
+        "noise-procedural",
+        "shader-effects"
+      ],
+      "priority_score": 74,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "musical-christmas-lights",
+      "name": "musical-christmas-lights",
+      "url": "https://github.com/dilums/musical-christmas-lights",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-23T14:44:19Z",
+      "updated": "2023-03-23",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "3c03591c6f433463284f5a6826aa4a5c695c3ad9",
+      "homepage": "https://dilums.github.io/musical-christmas-lights/",
+      "topics": [],
+      "capability_groups": [
+        "path-animation",
+        "audio-reactive"
+      ],
+      "priority_score": 72,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "xmas-ornaments",
+      "name": "xmas-ornaments",
+      "url": "https://github.com/dilums/xmas-ornaments",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-22T14:45:22Z",
+      "updated": "2023-03-22",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "2ebf54faa22631daf63a67d01a99739f06de65f9",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "instancing-points",
+        "parametric-geometry"
+      ],
+      "priority_score": 72,
+      "score_basis": "manual rubric after source inspection",
+      "tier": "A",
+      "evidence_status": "SOURCE_VERIFIED"
+    },
+    {
+      "id": "nextjs-shadcn-dashboard",
+      "name": "nextjs-shadcn-dashboard",
+      "url": "https://github.com/dilums/nextjs-shadcn-dashboard",
+      "description": "Next.js dashboard starter with Shadcn",
+      "language": "TypeScript",
+      "stars": 7,
+      "pushedAt": "2023-09-08T13:29:10Z",
+      "updated": "2023-09-08",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "42cd9f39cdeb7bea10eb5d7c2b39adfeebf45316",
+      "homepage": "https://nextjs-shadcn-dashboard.netlify.app/",
+      "topics": [
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "zustand"
+        },
+        {
+          "name": "shadcn-ui"
+        }
+      ],
+      "capability_groups": [
+        "particle-systems-gpu",
+        "data-visualization-svg",
+        "interaction-picking"
+      ],
+      "priority_score": 70,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "ml-bytedance-animatediff-lightning",
+      "name": "ml-bytedance-animatediff-lightning",
+      "url": "https://github.com/dilums/ml-bytedance-animatediff-lightning",
+      "description": "",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "pushedAt": "2024-03-22T13:15:18Z",
+      "updated": "2024-03-22",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "aac5462be5ff65f535569d00754e10716809e861",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "shader-effects"
+      ],
+      "priority_score": 69,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "ml-bytedance-sdxl-lightning",
+      "name": "ml-bytedance-sdxl-lightning",
+      "url": "https://github.com/dilums/ml-bytedance-sdxl-lightning",
+      "description": "experiments with ByteDance's SDXL-Lightning model for generating images from text prompts",
+      "language": "Jupyter Notebook",
+      "stars": 3,
+      "pushedAt": "2024-03-20T15:50:41Z",
+      "updated": "2024-03-20",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "1bef7d08c4ee3d134c1ed1e16460163656782177",
+      "homepage": "",
+      "topics": [
+        {
+          "name": "image-generation"
+        },
+        {
+          "name": "machine-learning"
+        },
+        {
+          "name": "sdxl"
+        }
+      ],
+      "capability_groups": [
+        "shader-effects"
+      ],
+      "priority_score": 69,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "customizable-react-dashboard-with-charts",
+      "name": "customizable-react-dashboard-with-charts",
+      "url": "https://github.com/dilums/customizable-react-dashboard-with-charts",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-28T14:42:47Z",
+      "updated": "2023-03-28",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "eac83918b76fe38b931a76a3e9882399663fbc0a",
+      "homepage": "https://codesandbox.io/s/customizable-react-dashboard-with-charts-dg3tj",
+      "topics": [],
+      "capability_groups": [
+        "data-visualization-svg",
+        "interaction-picking"
+      ],
+      "priority_score": 69,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "stranger-things-scrabble",
+      "name": "stranger-things-scrabble",
+      "url": "https://github.com/dilums/stranger-things-scrabble",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-19T07:46:09Z",
+      "updated": "2023-03-19",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "5fef20dd66159c442b62981da9bc2d97235b906d",
+      "homepage": "https://dilums.github.io/stranger-things-scrabble/",
+      "topics": [
+        {
+          "name": "animation"
+        },
+        {
+          "name": "d3js"
+        },
+        {
+          "name": "gsap"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 69,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "circular-monopoly-board",
+      "name": "circular-monopoly-board",
+      "url": "https://github.com/dilums/circular-monopoly-board",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-18T12:42:14Z",
+      "updated": "2023-03-18",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "dcb0770661a6fe5c02c2f9bdcf435dc0d6a3023e",
+      "homepage": "https://dilums.github.io/circular-monopoly-board/",
+      "topics": [
+        {
+          "name": "d3js"
+        },
+        {
+          "name": "ui"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 69,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "nft-dashboard",
+      "name": "nft-dashboard",
+      "url": "https://github.com/dilums/nft-dashboard",
+      "description": "Dashboard for a NFT marketplace",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushedAt": "2023-04-01T02:57:49Z",
+      "updated": "2023-04-01",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "ff04d4b5479cab822118c6ca059cb03659b4762b",
+      "homepage": "https://dilums-nft-dashboard.netlify.app",
+      "topics": [
+        {
+          "name": "crypto"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "nft"
+        },
+        {
+          "name": "react"
+        },
+        {
+          "name": "web3"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg",
+        "interaction-picking"
+      ],
+      "priority_score": 67,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "react-dashboard",
+      "name": "react-dashboard",
+      "url": "https://github.com/dilums/react-dashboard",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 7,
+      "pushedAt": "2023-04-01T02:50:05Z",
+      "updated": "2023-04-01",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "5f0d01cf85ae83d93f42270f7e5006304a0661da",
+      "homepage": "https://dilums-react-dashboard.netlify.app",
+      "topics": [
+        {
+          "name": "d3"
+        },
+        {
+          "name": "dashboard"
+        },
+        {
+          "name": "datavisualization"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "react"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg",
+        "interaction-picking"
+      ],
+      "priority_score": 67,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "react-streaming-dashboard",
+      "name": "react-streaming-dashboard",
+      "url": "https://github.com/dilums/react-streaming-dashboard",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2023-04-01T02:39:45Z",
+      "updated": "2023-04-01",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "1bd017fc1abf4c2670b1c684419e1d69722705de",
+      "homepage": "https://react-streaming-dashboard.netlify.app/",
+      "topics": [
+        {
+          "name": "dashboard"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "react"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg",
+        "interaction-picking"
+      ],
+      "priority_score": 67,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "santas-dashboard",
+      "name": "santas-dashboard",
+      "url": "https://github.com/dilums/santas-dashboard",
+      "description": "Dashboard for Santa. Created by responses from Chat GPT",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2023-04-01T02:26:47Z",
+      "updated": "2023-04-01",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "3f5923512f3d52e13d3d47a5547f4475afa52b46",
+      "homepage": "https://santas-dashboard.netlify.app",
+      "topics": [
+        {
+          "name": "chatgpt"
+        },
+        {
+          "name": "christmas"
+        },
+        {
+          "name": "dashboard"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "reactjs"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg",
+        "interaction-picking"
+      ],
+      "priority_score": 67,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "let-there-be-light",
+      "name": "let-there-be-light",
+      "url": "https://github.com/dilums/let-there-be-light",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2023-03-24T13:02:18Z",
+      "updated": "2023-03-24",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "0c2a74841aedb9f4946d093d16227f0bf62e8805",
+      "homepage": "https://codepen.io/dilums/live/eYgPrNq",
+      "topics": [],
+      "capability_groups": [
+        "shader-effects"
+      ],
+      "priority_score": 66,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "perlin-canvas",
+      "name": "perlin-canvas",
+      "url": "https://github.com/dilums/perlin-canvas",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-20T15:21:47Z",
+      "updated": "2023-03-20",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "2fda026c587d573b22de3244358e288cb5e75e61",
+      "homepage": "https://dilums.github.io/perlin-canvas/",
+      "topics": [],
+      "capability_groups": [
+        "noise-procedural"
+      ],
+      "priority_score": 66,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "google-scrappers",
+      "name": "google-scrappers",
+      "url": "https://github.com/dilums/google-scrappers",
+      "description": "Scrappers to extract data from google search results",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "pushedAt": "2019-01-07T06:23:48Z",
+      "updated": "2019-01-07",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "master",
+      "latest_commit": "b418bb8ccf58ac6e3a75f07f1210f39a3923f279",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 66,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "Reddit-scrapper",
+      "name": "Reddit-scrapper",
+      "url": "https://github.com/dilums/Reddit-scrapper",
+      "description": "Scrapper for getting data from subreddits",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "pushedAt": "2019-01-07T06:11:51Z",
+      "updated": "2019-01-07",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "master",
+      "latest_commit": "1c20a2c286715499780524662f75a9ba7a471e79",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 66,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "GOT-networks",
+      "name": "GOT-networks",
+      "url": "https://github.com/dilums/GOT-networks",
+      "description": "Analyzing data from 'A song of Ice and Fire' book series using networtkx",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "pushedAt": "2018-11-26T12:52:57Z",
+      "updated": "2018-11-26",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "master",
+      "latest_commit": "3b18373beddbe8704241acbd6ff46bd348047ee7",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 66,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "biometric-scanner-animation",
+      "name": "biometric-scanner-animation",
+      "url": "https://github.com/dilums/biometric-scanner-animation",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-18T12:53:14Z",
+      "updated": "2023-03-18",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "71557b7fc80394f9811d3dbc2761a868b925c199",
+      "homepage": "https://dilums.github.io/biometric-scanner-animation/",
+      "topics": [
+        {
+          "name": "canvas"
+        }
+      ],
+      "capability_groups": [
+        "ui-animation-transitions"
+      ],
+      "priority_score": 65,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "Monochromatic-Forest-Generator",
+      "name": "Monochromatic-Forest-Generator",
+      "url": "https://github.com/dilums/Monochromatic-Forest-Generator",
+      "description": "A unique monochromatic forest landscape generator built with React and Next.js, generating SVG images with a single click",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushedAt": "2023-03-26T06:56:47Z",
+      "updated": "2023-03-26",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "1bba5dc8dd647e3d578fea3495719bba35ebf6ba",
+      "homepage": "https://monochromatic-forest-generator.netlify.app",
+      "topics": [
+        {
+          "name": "generative-art"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "react"
+        },
+        {
+          "name": "svg"
+        }
+      ],
+      "capability_groups": [
+        "noise-procedural",
+        "interaction-picking",
+        "svg-path-animation"
+      ],
+      "priority_score": 64,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "interactive-remix-routing-v2",
+      "name": "interactive-remix-routing-v2",
+      "url": "https://github.com/dilums/interactive-remix-routing-v2",
+      "description": "Interactive app to demonstrate how Remix-run routing version 2 works ",
+      "language": "TypeScript",
+      "stars": 53,
+      "pushedAt": "2023-10-13T11:49:07Z",
+      "updated": "2023-10-13",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "5ba585816b16911c18b1bb4689757f51e3cbf850",
+      "homepage": "https://interactive-remix-routing-v2.netlify.app",
+      "topics": [
+        {
+          "name": "reactjs"
+        },
+        {
+          "name": "remix-run"
+        },
+        {
+          "name": "routing"
+        }
+      ],
+      "capability_groups": [
+        "interaction-picking",
+        "ui-animation-transitions"
+      ],
+      "priority_score": 63,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "spotify-misfit",
+      "name": "spotify-misfit",
+      "url": "https://github.com/dilums/spotify-misfit",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2023-03-25T05:28:16Z",
+      "updated": "2023-03-25",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "7e4654628ac9e65501a9aca9fa1dad1e305b3dae",
+      "homepage": "https://codepen.io/dilums/live/KKWKdxR",
+      "topics": [],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 63,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "neomorphic-candlestick-chart",
+      "name": "neomorphic-candlestick-chart",
+      "url": "https://github.com/dilums/neomorphic-candlestick-chart",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-21T06:38:24Z",
+      "updated": "2023-03-21",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "aa07435e7043f4eb587a874ae050ca777d7f1b22",
+      "homepage": "https://dilums.github.io/neomorphic-candlestick-chart/",
+      "topics": [],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 63,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "ui-motion-text-fill-animation",
+      "name": "ui-motion-text-fill-animation",
+      "url": "https://github.com/dilums/ui-motion-text-fill-animation",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2023-03-19T08:20:37Z",
+      "updated": "2023-03-19",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "f8f043bc5ec5463729c78f9e619d2dd92938a260",
+      "homepage": "https://dilums.github.io/ui-motion-text-fill-animation/",
+      "topics": [],
+      "capability_groups": [
+        "ui-animation-transitions",
+        "svg-path-animation"
+      ],
+      "priority_score": 63,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "radial-bar-chart-animated",
+      "name": "radial-bar-chart-animated",
+      "url": "https://github.com/dilums/radial-bar-chart-animated",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-19T07:36:13Z",
+      "updated": "2023-03-19",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "d4b679c2f242b5cd45aa573c401301076698c97f",
+      "homepage": "https://dilums.github.io/radial-bar-chart-animated/",
+      "topics": [
+        {
+          "name": "d3"
+        },
+        {
+          "name": "perlin-noise"
+        },
+        {
+          "name": "visualization"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 63,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "share-dashboard-bento-grid",
+      "name": "share-dashboard-bento-grid",
+      "url": "https://github.com/dilums/share-dashboard-bento-grid",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushedAt": "2025-10-16T04:49:05Z",
+      "updated": "2025-10-16",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "c5e48396cab3064ffd7a76fee5f10e0605bb2e0b",
+      "homepage": "https://dilums-demos.vercel.app/share-dashboard-bento-grid",
+      "topics": [
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "shadcn-ui"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg",
+        "interaction-picking"
+      ],
+      "priority_score": 62,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "user-management-dashboard",
+      "name": "user-management-dashboard",
+      "url": "https://github.com/dilums/user-management-dashboard",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 2,
+      "pushedAt": "2025-10-15T15:29:30Z",
+      "updated": "2025-10-15",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "7a1a2e2d04302ce742f4f44327be4cb248adcaf4",
+      "homepage": "https://dilums-demos.vercel.app/user-management-dashboard",
+      "topics": [
+        {
+          "name": "nestjs"
+        },
+        {
+          "name": "shadcn"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg",
+        "interaction-picking"
+      ],
+      "priority_score": 62,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "connections-dashboard-layout",
+      "name": "connections-dashboard-layout",
+      "url": "https://github.com/dilums/connections-dashboard-layout",
+      "description": "dashboard layout inspired by a dribble shot",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2024-07-26T16:54:56Z",
+      "updated": "2024-07-26",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "259d7cfcf1887061e2e0c2284be0c3249f9746c6",
+      "homepage": "https://connections-dashboard-layout.netlify.app/",
+      "topics": [
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "reactjs"
+        },
+        {
+          "name": "shadcn-ui"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg",
+        "interaction-picking"
+      ],
+      "priority_score": 62,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "ml-vikhyat-moondream",
+      "name": "ml-vikhyat-moondream",
+      "url": "https://github.com/dilums/ml-vikhyat-moondream",
+      "description": "",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "pushedAt": "2024-03-20T16:28:24Z",
+      "updated": "2024-03-20",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "99cd2b047d35c447f625cb31bd8c68dc72f3c698",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 62,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "B",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "dashboard-for-santa",
+      "name": "dashboard-for-santa",
+      "url": "https://github.com/dilums/dashboard-for-santa",
+      "description": "A conversation with chat GPT on how to create a dashboard for Santa",
+      "language": "HTML/JS",
+      "stars": 0,
+      "pushedAt": "2022-12-21T14:01:07Z",
+      "updated": "2022-12-21",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "6dcc14ffec728c3d546554e79184969f8ddefcbb",
+      "homepage": "",
+      "topics": [
+        {
+          "name": "chatgpt"
+        },
+        {
+          "name": "reactjs"
+        },
+        {
+          "name": "svg"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg",
+        "interaction-picking"
+      ],
+      "priority_score": 61,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "react-animated-barchart",
+      "name": "react-animated-barchart",
+      "url": "https://github.com/dilums/react-animated-barchart",
+      "description": "Animated bar chart using react-spring",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2021-07-10T12:13:47Z",
+      "updated": "2021-07-10",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "master",
+      "latest_commit": "f24719b4ee5910fc95a8d50698df1a74b7b8c1c8",
+      "homepage": "https://codesandbox.io/s/react-animated-barchart-9tmy7",
+      "topics": [
+        {
+          "name": "react"
+        },
+        {
+          "name": "reactjs"
+        },
+        {
+          "name": "javascript"
+        },
+        {
+          "name": "tailwindcss"
+        }
+      ],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 60,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "aisdk-threejs-starter",
+      "name": "aisdk-threejs-starter",
+      "url": "https://github.com/dilums/aisdk-threejs-starter",
+      "description": "A starter project illustrating how to use the AI SDK to build AI-driven 3D environments using Three.js.",
+      "language": "TypeScript",
+      "stars": 30,
+      "pushedAt": "2025-09-28T15:36:37Z",
+      "updated": "2025-09-28",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "8b182dc5314fc622e61f262fc6bc0301bc31e2c3",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "particle-systems-gpu"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "react-vis-17",
+      "name": "react-vis-17",
+      "url": "https://github.com/dilums/react-vis-17",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-09-03T14:06:23Z",
+      "updated": "2023-09-03",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "92e9a5a3ec421b211dc054c3c4ee4966ba9aa36a",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "octo-sniffle",
+      "name": "octo-sniffle",
+      "url": "https://github.com/dilums/octo-sniffle",
+      "description": "",
+      "language": "HTML/JS",
+      "stars": 0,
+      "pushedAt": "2023-09-02T06:02:44Z",
+      "updated": "2023-09-02",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "1b9fd8cfbf35ba1dc38a6d55ededfd104e4bace0",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "urban-umbrella",
+      "name": "urban-umbrella",
+      "url": "https://github.com/dilums/urban-umbrella",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-07-07T15:52:07Z",
+      "updated": "2023-07-07",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "c89d41bbbc0b6fa65fddd27b0e580d7c1ae03b52",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "musical-eureka",
+      "name": "musical-eureka",
+      "url": "https://github.com/dilums/musical-eureka",
+      "description": "Just a dummy repo to test NPM publishing",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-06-10T09:59:47Z",
+      "updated": "2023-06-10",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "84f84b2ae484ced13f34a96e56b342744b0c5743",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "audio-reactive"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "coin-toss",
+      "name": "coin-toss",
+      "url": "https://github.com/dilums/coin-toss",
+      "description": "Just a dummy repo to test NPM publishing",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-06-10T08:29:11Z",
+      "updated": "2023-06-10",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "038bb8a4e7028c1e1fe94724e821d10636c962b4",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "html-css-boilerplate",
+      "name": "html-css-boilerplate",
+      "url": "https://github.com/dilums/html-css-boilerplate",
+      "description": "A simple webpack-based boilerplate for quickly setting up HTML and SCSS projects with hot reloading.",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2023-05-02T06:05:00Z",
+      "updated": "2023-05-02",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "e32544164c27587efac4e4adbf81f75020e8428a",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "card-interactions-with-gsap",
+      "name": "card-interactions-with-gsap",
+      "url": "https://github.com/dilums/card-interactions-with-gsap",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2023-03-25T05:39:39Z",
+      "updated": "2023-03-25",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "01cf073f003b17d5fcc4d07313c920a5658013a5",
+      "homepage": "https://dilums.github.io/card-interactions-with-gsap/",
+      "topics": [],
+      "capability_groups": [
+        "ui-animation-transitions"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "click-to-send",
+      "name": "click-to-send",
+      "url": "https://github.com/dilums/click-to-send",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2023-03-24T13:00:05Z",
+      "updated": "2023-03-24",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "02880fa5d86f954d343532adadc6d8c13ce164ae",
+      "homepage": "https://codepen.io/dilums/live/rNjpxjb",
+      "topics": [],
+      "capability_groups": [
+        "interaction-picking"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "around-the-world",
+      "name": "around-the-world",
+      "url": "https://github.com/dilums/around-the-world",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-23T14:49:09Z",
+      "updated": "2023-03-23",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "910fafc48a1d4735e72f4dc05e5f2948510ffd96",
+      "homepage": "https://dilums.github.io/around-the-world/",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "kinematic-creatures",
+      "name": "kinematic-creatures",
+      "url": "https://github.com/dilums/kinematic-creatures",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-22T14:41:47Z",
+      "updated": "2023-03-22",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "5cb2408262dd271b1f9ae1746c32161ee54e07dc",
+      "homepage": "https://dilums.github.io/kinematic-creatures/",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "unity",
+      "name": "unity",
+      "url": "https://github.com/dilums/unity",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2023-03-22T14:37:21Z",
+      "updated": "2023-03-22",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "b114cf8d14bce3194d9267a87ccc1d02c72bc7d8",
+      "homepage": "https://dilums.github.io/unity/",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "l-system",
+      "name": "l-system",
+      "url": "https://github.com/dilums/l-system",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-22T14:33:50Z",
+      "updated": "2023-03-22",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "738b6de0de79e241655b3e81aa0fdd5bdf691685",
+      "homepage": "https://dilums.github.io/l-system/",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "jack-daniels-hero-section-animation",
+      "name": "jack-daniels-hero-section-animation",
+      "url": "https://github.com/dilums/jack-daniels-hero-section-animation",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-22T14:30:06Z",
+      "updated": "2023-03-22",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "c85418c6abcb57064dbb49852d14c3046eae70b1",
+      "homepage": "https://dilums.github.io/jack-daniels-hero-section-animation/",
+      "topics": [],
+      "capability_groups": [
+        "ui-animation-transitions"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "mystical",
+      "name": "mystical",
+      "url": "https://github.com/dilums/mystical",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2023-03-21T06:59:19Z",
+      "updated": "2023-03-21",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "f78d34f1721854672412bdf2f4812648980103d7",
+      "homepage": "https://dilums.github.io/mystical/",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "vuejs-hexagon-grid",
+      "name": "vuejs-hexagon-grid",
+      "url": "https://github.com/dilums/vuejs-hexagon-grid",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2023-03-21T06:33:51Z",
+      "updated": "2023-03-21",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "26feceac7d864b589ab8508c6f105de15181a3c7",
+      "homepage": "https://dilums.github.io/vuejs-hexagon-grid/",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "randombook",
+      "name": "randombook",
+      "url": "https://github.com/dilums/randombook",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2023-03-20T15:11:56Z",
+      "updated": "2023-03-20",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "74658858377748a6d652018a324dc5b09daa3efc",
+      "homepage": "https://dilums.github.io/randombook/",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "random-attractors",
+      "name": "random-attractors",
+      "url": "https://github.com/dilums/random-attractors",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-20T15:00:03Z",
+      "updated": "2023-03-20",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "11d66043d1abc02f671ecbd4a1b20e01dd2ae45c",
+      "homepage": "https://dilums.github.io/random-attractors/",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "image-slider-ripple-effect",
+      "name": "image-slider-ripple-effect",
+      "url": "https://github.com/dilums/image-slider-ripple-effect",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2023-03-20T14:42:41Z",
+      "updated": "2023-03-20",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "c19cda9239f44e9f12847efed4f4c31ab29fc40c",
+      "homepage": "https://dilums.github.io/image-slider-ripple-effect/",
+      "topics": [],
+      "capability_groups": [
+        "interaction-picking",
+        "ui-animation-transitions"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "music-player-neumorphic",
+      "name": "music-player-neumorphic",
+      "url": "https://github.com/dilums/music-player-neumorphic",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2023-03-19T08:08:47Z",
+      "updated": "2023-03-19",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "982ad3ddfdb067eca5625c12f9d02c38bf310b41",
+      "homepage": "https://dilums.github.io/music-player-neumorphic/",
+      "topics": [],
+      "capability_groups": [
+        "audio-reactive"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "responsive-strandbeest",
+      "name": "responsive-strandbeest",
+      "url": "https://github.com/dilums/responsive-strandbeest",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2023-03-19T07:56:32Z",
+      "updated": "2023-03-19",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "4eb0e454bb4d089de4c40da21f51c4efacad4e24",
+      "homepage": "https://dilums.github.io/responsive-strandbeest/",
+      "topics": [
+        {
+          "name": "animation"
+        },
+        {
+          "name": "canvas"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "react-state-management",
+      "name": "react-state-management",
+      "url": "https://github.com/dilums/react-state-management",
+      "description": "A quick reference guide/cheatsheet for state management in React with or without state management libraries.",
+      "language": "HTML/JS",
+      "stars": 0,
+      "pushedAt": "2023-03-04T12:23:15Z",
+      "updated": "2023-03-04",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "6c20abe678537dc168a2587412f920e9162213a1",
+      "homepage": "",
+      "topics": [
+        {
+          "name": "react"
+        },
+        {
+          "name": "reactjs"
+        },
+        {
+          "name": "recoil"
+        },
+        {
+          "name": "redux"
+        },
+        {
+          "name": "zustand"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 59,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "viz-data",
+      "name": "viz-data",
+      "url": "https://github.com/dilums/viz-data",
+      "description": "Numeric data visualization using three.js",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2019-01-07T16:09:53Z",
+      "updated": "2019-01-07",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "d8f28a4b338230050c22dc52deb80cebb3bb32aa",
+      "homepage": "https://dilums.github.io/viz-data/",
+      "topics": [],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 58,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "Species-distribution",
+      "name": "Species-distribution",
+      "url": "https://github.com/dilums/Species-distribution",
+      "description": "Modeling species’ geographic distributions using folium",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "pushedAt": "2018-11-26T12:15:02Z",
+      "updated": "2018-11-26",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "f28eb57c3f60284d2b0fb2ce7a80ed83a586c0fa",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 58,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "huggingface-object-detecton",
+      "name": "huggingface-object-detecton",
+      "url": "https://github.com/dilums/huggingface-object-detecton",
+      "description": "Object detection app with Next.js and Hugging Face Inference API",
+      "language": "TypeScript",
+      "stars": 2,
+      "pushedAt": "2023-09-06T15:20:46Z",
+      "updated": "2023-09-06",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "e10c4eeb78efa4a24202cff039d80d853ab4481b",
+      "homepage": "https://huggingface-object-detecton.vercel.app",
+      "topics": [
+        {
+          "name": "huggingface"
+        },
+        {
+          "name": "machine-learning"
+        },
+        {
+          "name": "object-detection"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 57,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "legendary-octo-succotash",
+      "name": "legendary-octo-succotash",
+      "url": "https://github.com/dilums/legendary-octo-succotash",
+      "description": "test repo",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2023-07-07T16:36:26Z",
+      "updated": "2023-07-07",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "560e8507d7f1d91f088aa7227e0984a2cea1c162",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 57,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "react-range-sliders",
+      "name": "react-range-sliders",
+      "url": "https://github.com/dilums/react-range-sliders",
+      "description": "A couple of experiments with range sliders. All of these demonstrations utilize an HTML input with type=\"range\". There is no reliance on drag event listeners. Instead, they employ a unique approach using special CSS positioning techniques to make the process more intriguing. ",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushedAt": "2023-06-15T15:51:02Z",
+      "updated": "2023-06-15",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "eb24f3a8c02732394f1f8ad9b6522c42dbf4fd3c",
+      "homepage": "https://react-range-sliders.vercel.app",
+      "topics": [
+        {
+          "name": "css"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "range"
+        },
+        {
+          "name": "react"
+        },
+        {
+          "name": "sliders"
+        }
+      ],
+      "capability_groups": [
+        "hierarchical-animation",
+        "interaction-picking",
+        "ui-animation-transitions"
+      ],
+      "priority_score": 57,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "react-generative-bedroom-wall-art",
+      "name": "react-generative-bedroom-wall-art",
+      "url": "https://github.com/dilums/react-generative-bedroom-wall-art",
+      "description": "Using React to generate bedroom wall art",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushedAt": "2022-11-05T08:46:06Z",
+      "updated": "2022-11-05",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "baed16d52314ed0728fd5ae8c7b28f1930317527",
+      "homepage": "https://react-generative-bedroom-wall-art.vercel.app",
+      "topics": [
+        {
+          "name": "generative-art"
+        },
+        {
+          "name": "generator"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "react"
+        },
+        {
+          "name": "ui"
+        },
+        {
+          "name": "ui-design"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 57,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "react-shopping-layout",
+      "name": "react-shopping-layout",
+      "url": "https://github.com/dilums/react-shopping-layout",
+      "description": "React layout for a small marketplace",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2022-11-05T07:39:15Z",
+      "updated": "2022-11-05",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "4f1e859095d7cb800ee0ab68611fcff27440b881",
+      "homepage": "https://react-shopping-layout.vercel.app",
+      "topics": [
+        {
+          "name": "layout"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "react"
+        },
+        {
+          "name": "tailwindcss"
+        },
+        {
+          "name": "ui"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 57,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "react-cafe-menu-layout",
+      "name": "react-cafe-menu-layout",
+      "url": "https://github.com/dilums/react-cafe-menu-layout",
+      "description": "Cafe menu layout using Next.js and Tailwind CSS",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushedAt": "2022-11-05T06:39:55Z",
+      "updated": "2022-11-05",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "cb286a7112ef59fb6c86835c776c483bfce6cc4c",
+      "homepage": "https://react-cafe-menu-layout.vercel.app",
+      "topics": [
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "reactjs"
+        },
+        {
+          "name": "tailwindcss"
+        },
+        {
+          "name": "ui"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 57,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "nextjs-starter-with-tailwind",
+      "name": "nextjs-starter-with-tailwind",
+      "url": "https://github.com/dilums/nextjs-starter-with-tailwind",
+      "description": "Next.js starter template with TailwindCSS and a custom head for SEO",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushedAt": "2023-04-08T03:22:15Z",
+      "updated": "2023-04-08",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "871c6fc82db7b9597f37f4e6dea7c902d01782de",
+      "homepage": "https://nextjs-starter-with-tailwind.netlify.app",
+      "topics": [
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "seo"
+        },
+        {
+          "name": "tailwindcss"
+        }
+      ],
+      "capability_groups": [
+        "particle-systems-gpu"
+      ],
+      "priority_score": 56,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "interactive-slider-animation",
+      "name": "interactive-slider-animation",
+      "url": "https://github.com/dilums/interactive-slider-animation",
+      "description": "Animated slider using react-spring and react-use-gesture",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2021-07-12T16:48:26Z",
+      "updated": "2021-07-12",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "master",
+      "latest_commit": "31649f6c1e0e364c921a9d7a3c9aeca730a6387b",
+      "homepage": "https://codesandbox.io/s/interactive-slider-animation-su71j",
+      "topics": [
+        {
+          "name": "react"
+        },
+        {
+          "name": "reactjs"
+        },
+        {
+          "name": "javascript"
+        },
+        {
+          "name": "html"
+        },
+        {
+          "name": "css"
+        },
+        {
+          "name": "tailwindcss"
+        },
+        {
+          "name": "react-spring"
+        },
+        {
+          "name": "react-use-gesture"
+        }
+      ],
+      "capability_groups": [
+        "interaction-picking",
+        "ui-animation-transitions"
+      ],
+      "priority_score": 56,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "cra-boilerplate-w-react-spring",
+      "name": "cra-boilerplate-w-react-spring",
+      "url": "https://github.com/dilums/cra-boilerplate-w-react-spring",
+      "description": "React Boilerplate for quick component prototyping ",
+      "language": "HTML",
+      "stars": 1,
+      "pushedAt": "2021-07-09T17:05:26Z",
+      "updated": "2021-07-09",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "master",
+      "latest_commit": "0d99d90bb4665c3574edef574e1ceffec4605367",
+      "homepage": "",
+      "topics": [
+        {
+          "name": "react"
+        },
+        {
+          "name": "reactjs"
+        },
+        {
+          "name": "react-spring"
+        },
+        {
+          "name": "javascript"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 56,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "django-basics",
+      "name": "django-basics",
+      "url": "https://github.com/dilums/django-basics",
+      "description": "A boilerplate for Django applications",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2018-10-07T14:42:16Z",
+      "updated": "2018-10-07",
+      "isFork": false,
+      "isArchived": false,
+      "license": "MIT",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "master",
+      "latest_commit": "898c672a0bc8d44a765c0cae84de4424e6f692ae",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 56,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "dilums",
+      "name": "dilums",
+      "url": "https://github.com/dilums/dilums",
+      "description": "",
+      "language": "HTML/JS",
+      "stars": 0,
+      "pushedAt": "2026-10-15T05:44:35Z",
+      "updated": "2026-10-15",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "7103753b3db9dca1d491d8f267fcdd8d5dbeb13c",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 54,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "pandakeeper",
+      "name": "pandakeeper",
+      "url": "https://github.com/dilums/pandakeeper",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 13,
+      "pushedAt": "2026-09-08T03:03:20Z",
+      "updated": "2026-09-08",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "637a80926340ed40e12529e6905b40fb6b2ce52e",
+      "homepage": "https://pandakeeper.vercel.app/",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 54,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "opencv-blob-tracking",
+      "name": "opencv-blob-tracking",
+      "url": "https://github.com/dilums/opencv-blob-tracking",
+      "description": "",
+      "language": "Jupyter Notebook",
+      "stars": 38,
+      "pushedAt": "2025-11-28T12:35:30Z",
+      "updated": "2025-11-28",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "7ed2c410cf8465d1f649a1fb02dcb7f144fead63",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 54,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "bill-splitter-app",
+      "name": "bill-splitter-app",
+      "url": "https://github.com/dilums/bill-splitter-app",
+      "description": "Mobile bill splitter app with React",
+      "language": "JavaScript",
+      "stars": 2,
+      "pushedAt": "2024-08-24T07:09:05Z",
+      "updated": "2024-08-24",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "f1baf5e459ca92ea06713590fe1e5d651b57d8a5",
+      "homepage": "https://bill-splitter-app-dribble.netlify.app",
+      "topics": [
+        {
+          "name": "react"
+        },
+        {
+          "name": "tailwindcss"
+        },
+        {
+          "name": "vite"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 54,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "dilums.github.io",
+      "name": "dilums.github.io",
+      "url": "https://github.com/dilums/dilums.github.io",
+      "description": "My Homepage",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushedAt": "2024-04-23T01:49:58Z",
+      "updated": "2024-04-23",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "2224c4797561c0b0211d614edb4fdcbdde927aa9",
+      "homepage": "https://dilums.github.io/",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 54,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "d-reduction",
+      "name": "d-reduction",
+      "url": "https://github.com/dilums/d-reduction",
+      "description": "Dimensionality reduction algorithm analysis",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "pushedAt": "2019-01-07T15:52:29Z",
+      "updated": "2019-01-07",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "2629da3d3b83012f40b6c31dd1ad7e5ed72f6cb3",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 54,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "w2v",
+      "name": "w2v",
+      "url": "https://github.com/dilums/w2v",
+      "description": "Analysing Word2vec Algorithms",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "pushedAt": "2019-01-06T15:19:22Z",
+      "updated": "2019-01-06",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "da3241ca09c93fd8589475c74d83439b89d0ce51",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 54,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "kimi-k3-ecommerce-storefront",
+      "name": "kimi-k3-ecommerce-storefront",
+      "url": "https://github.com/dilums/kimi-k3-ecommerce-storefront",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 23,
+      "pushedAt": "2026-09-08T03:40:52Z",
+      "updated": "2026-09-08",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "57bc8917e123b15d7d84f9d88876e281d1bbd6b9",
+      "homepage": "https://kimi-k3-ecommerce-storefront.vercel.app",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "got-chronicles",
+      "name": "got-chronicles",
+      "url": "https://github.com/dilums/got-chronicles",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-09-08T02:54:15Z",
+      "updated": "2026-09-08",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "b88871f0b170519f104b42b2d5af05b8bc8ac87e",
+      "homepage": "https://got-chronicles.vercel.app",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "send-button-animation",
+      "name": "send-button-animation",
+      "url": "https://github.com/dilums/send-button-animation",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 6,
+      "pushedAt": "2026-06-03T12:50:37Z",
+      "updated": "2026-06-03",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "a6a3fe17180606bebc710094ab06dea85d81bebb",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "ui-animation-transitions"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "v0-task-manager",
+      "name": "v0-task-manager",
+      "url": "https://github.com/dilums/v0-task-manager",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 6,
+      "pushedAt": "2026-02-20T03:31:58Z",
+      "updated": "2026-02-20",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "68dd48b4d2b5b733c8e0a1d6fca929d091562d84",
+      "homepage": "https://v0-v0-task-manager.vercel.app",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "v0-jira-clone",
+      "name": "v0-jira-clone",
+      "url": "https://github.com/dilums/v0-jira-clone",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 10,
+      "pushedAt": "2026-02-15T12:06:57Z",
+      "updated": "2026-02-15",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "155598bdb7a81e8f3fd53d5e88c1a78a1b498562",
+      "homepage": "https://v0-jira-clone-three.vercel.app",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "v0-blog",
+      "name": "v0-blog",
+      "url": "https://github.com/dilums/v0-blog",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 6,
+      "pushedAt": "2026-02-15T11:55:25Z",
+      "updated": "2026-02-15",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "642aba5616bd8c0278de7f855bb137b4318ece9c",
+      "homepage": "https://v0-blog-green-delta.vercel.app",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "gemini-3-chess",
+      "name": "gemini-3-chess",
+      "url": "https://github.com/dilums/gemini-3-chess",
+      "description": "Interactive chess app made with Gemini 3 Pro",
+      "language": "TypeScript",
+      "stars": 12,
+      "pushedAt": "2025-11-23T16:10:46Z",
+      "updated": "2025-11-23",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "26dc7642dcb05b2c3a5d7970633ff63ac92177de",
+      "homepage": "https://gemini-3-chess.vercel.app/",
+      "topics": [],
+      "capability_groups": [
+        "interaction-picking"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "gemini-3-smart-home-app",
+      "name": "gemini-3-smart-home-app",
+      "url": "https://github.com/dilums/gemini-3-smart-home-app",
+      "description": "Smart Home App  made with Gemini 3 Pro",
+      "language": "TypeScript",
+      "stars": 20,
+      "pushedAt": "2025-11-22T16:23:09Z",
+      "updated": "2025-11-22",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "afb8b961c4eaa482507ec72c770afb06df49b28e",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "hexapod-robot-simulator",
+      "name": "hexapod-robot-simulator",
+      "url": "https://github.com/dilums/hexapod-robot-simulator",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 53,
+      "pushedAt": "2025-11-06T15:57:26Z",
+      "updated": "2025-11-06",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "f0e5dc24369a3c77d596eac5762e674403687373",
+      "homepage": "https://hexapod-robot-simulator.vercel.app",
+      "topics": [],
+      "capability_groups": [
+        "hierarchical-animation"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "update-payment-method-dialog",
+      "name": "update-payment-method-dialog",
+      "url": "https://github.com/dilums/update-payment-method-dialog",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2025-10-16T04:27:02Z",
+      "updated": "2025-10-16",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "2d3365edc92fc98a62653c4d8886cf7a63e5feb8",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "share-project-dialog",
+      "name": "share-project-dialog",
+      "url": "https://github.com/dilums/share-project-dialog",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushedAt": "2025-10-16T04:20:56Z",
+      "updated": "2025-10-16",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "4ee0c36d72ac9867d331634b56b8731c9694db2e",
+      "homepage": "https://dilums-demos.vercel.app/share-project-dialog",
+      "topics": [
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "shadcn"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "pricing-section-ui",
+      "name": "pricing-section-ui",
+      "url": "https://github.com/dilums/pricing-section-ui",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 2,
+      "pushedAt": "2025-10-16T04:13:44Z",
+      "updated": "2025-10-16",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "c4369a226a83b8934bfb2aec26419bfb66e09db1",
+      "homepage": "https://dilums-demos.vercel.app/pricing-section-ui",
+      "topics": [
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "shadcn-ui"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "chat-gpt-ui-redesign",
+      "name": "chat-gpt-ui-redesign",
+      "url": "https://github.com/dilums/chat-gpt-ui-redesign",
+      "description": "Chat GPT UI redesign based on a dribble shot",
+      "language": "TypeScript",
+      "stars": 13,
+      "pushedAt": "2024-05-01T06:30:46Z",
+      "updated": "2024-05-01",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "e69b05d547ebc54ca363a0897038e2c1a69388c1",
+      "homepage": "https://chat-gpt-ui-redesign.netlify.app",
+      "topics": [
+        {
+          "name": "chatgpt"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "tailwindcss"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "pycharts",
+      "name": "pycharts",
+      "url": "https://github.com/dilums/pycharts",
+      "description": "Python Charts Quick Reference",
+      "language": "Jupyter Notebook",
+      "stars": 1,
+      "pushedAt": "2019-01-06T14:03:13Z",
+      "updated": "2019-01-06",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "7da8270de3593bedde271fabd45752d4a0d26b13",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "data-visualization-svg"
+      ],
+      "priority_score": 52,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "podcast-ui",
+      "name": "podcast-ui",
+      "url": "https://github.com/dilums/podcast-ui",
+      "description": "UI for a podcast app inspired by a dribble shot",
+      "language": "TypeScript",
+      "stars": 2,
+      "pushedAt": "2023-04-09T07:16:37Z",
+      "updated": "2023-04-09",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "9d6cc4abdd7dd0db16f10d61953fac100b7b4b0d",
+      "homepage": "https://podcast-layout.netlify.app",
+      "topics": [
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "react"
+        },
+        {
+          "name": "tailwindcss"
+        }
+      ],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 49,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "lottie-animations-with-react",
+      "name": "lottie-animations-with-react",
+      "url": "https://github.com/dilums/lottie-animations-with-react",
+      "description": "How to use Lottie animations with React",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2023-03-26T03:17:34Z",
+      "updated": "2023-03-26",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "a7da3df0dd8dae91d8b10212509362d82f1595d2",
+      "homepage": "https://lottie-animations-with-react.netlify.app",
+      "topics": [
+        {
+          "name": "lottie"
+        },
+        {
+          "name": "lottie-web"
+        },
+        {
+          "name": "nextjs"
+        },
+        {
+          "name": "reactjs"
+        }
+      ],
+      "capability_groups": [
+        "ui-animation-transitions"
+      ],
+      "priority_score": 49,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "code-sandbox-react-template",
+      "name": "code-sandbox-react-template",
+      "url": "https://github.com/dilums/code-sandbox-react-template",
+      "description": "Created with CodeSandbox",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2021-07-28T05:41:27Z",
+      "updated": "2021-07-28",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "main",
+      "latest_commit": "eac98247f33cc5f72de0e57d09f385c7396ca090",
+      "homepage": "https://codesandbox.io/s/github/dilums/code-sandbox-react-template",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 48,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "olivegrove",
+      "name": "olivegrove",
+      "url": "https://github.com/dilums/olivegrove",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2019-02-11T06:02:12Z",
+      "updated": "2019-02-11",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "88cc5e5bf0fdac4fc40dc0c081127ea534fb3089",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 48,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "MovieSearch",
+      "name": "MovieSearch",
+      "url": "https://github.com/dilums/MovieSearch",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2019-02-11T04:56:32Z",
+      "updated": "2019-02-11",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "d652513f30679234c9d4286623f0177e5aaddbcc",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 48,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "questionnaires",
+      "name": "questionnaires",
+      "url": "https://github.com/dilums/questionnaires",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2019-02-02T12:46:19Z",
+      "updated": "2019-02-02",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "ee671643c3c17833224757db5776685f7f3babaa",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 48,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "QuestionnairesAPI",
+      "name": "QuestionnairesAPI",
+      "url": "https://github.com/dilums/QuestionnairesAPI",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2019-02-02T11:34:37Z",
+      "updated": "2019-02-02",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "1445d6eb56428d4d67819879b37b7b1f0c0ea402",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 48,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "jsml",
+      "name": "jsml",
+      "url": "https://github.com/dilums/jsml",
+      "description": "Experimenting with ML5.js",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2019-01-07T16:02:55Z",
+      "updated": "2019-01-07",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "3c00d1c3839c241fbd216582a3a71a2ea33045db",
+      "homepage": "https://dilums.github.io/jsml/",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 48,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "face-rec",
+      "name": "face-rec",
+      "url": "https://github.com/dilums/face-rec",
+      "description": "Comparison of face recognition libraries in Python",
+      "language": "Jupyter Notebook",
+      "stars": 0,
+      "pushedAt": "2019-01-07T15:58:12Z",
+      "updated": "2019-01-07",
+      "isFork": false,
+      "isArchived": false,
+      "license": "Unknown",
+      "license_verified": false,
+      "license_source": "no LICENSE file / GitHub license API empty",
+      "default_branch": "master",
+      "latest_commit": "904bd507dd3c2975da80f5899bf92d0dec9c0149",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "misc"
+      ],
+      "priority_score": 48,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "C",
+      "evidence_status": "REPO_METADATA_ONLY"
+    },
+    {
+      "id": "awesome-remix",
+      "name": "awesome-remix",
+      "url": "https://github.com/dilums/awesome-remix",
+      "description": "",
+      "language": "HTML/JS",
+      "stars": 0,
+      "pushedAt": "2021-12-12T02:33:41Z",
+      "updated": "2021-12-12",
+      "isFork": true,
+      "isArchived": false,
+      "license": "CC0-1.0",
+      "license_verified": true,
+      "license_source": "GitHub license API + LICENSE in repo",
+      "default_branch": "main",
+      "latest_commit": "0284f632b3c74192a823a70a4ddec0ada32653bc",
+      "homepage": "",
+      "topics": [],
+      "capability_groups": [
+        "ui-animation-transitions"
+      ],
+      "priority_score": 51,
+      "score_basis": "heuristic rubric, not source-audited",
+      "tier": "Excluded",
+      "evidence_status": "REPO_METADATA_ONLY"
+    }
+  ]
+}

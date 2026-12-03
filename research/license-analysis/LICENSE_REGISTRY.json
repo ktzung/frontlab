@@ -1,0 +1,1051 @@
+{
+  "generated_at": "2026-12-03",
+  "verification": "GitHub API license endpoint + LICENSE file trong bản clone nông (depth 1)",
+  "policy": "MIT cho phép dùng, sửa, phân phối kèm thông báo bản quyền. Không dùng asset ngoài repo khi chưa xác minh. Repo Unknown: chỉ học nguyên lý, không sao chép mã.",
+  "entries": [
+    {
+      "repo": "jet-engine-threejs",
+      "url": "https://github.com/dilums/jet-engine-threejs",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "b8601913ee2d524bac3d21758a9ca3c77818bfa5",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "remix-data-visualizations",
+      "url": "https://github.com/dilums/remix-data-visualizations",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "1b57c8fa40ad64fe0f39fe37b758619e5c5a744b",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "animated-solar-system-with-react-three-fiber",
+      "url": "https://github.com/dilums/animated-solar-system-with-react-three-fiber",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "67518d1f5c1fe52ba3cdf5596969fea9bc9912be",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "dna-structure-animation-3d",
+      "url": "https://github.com/dilums/dna-structure-animation-3d",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "6acd2aed1538a48296ae4d3973a2244f2d5579f3",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "force-directed-graph",
+      "url": "https://github.com/dilums/force-directed-graph",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "bf072d7149d6e9c2bfedd0a30a901bb7000b00b4",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "rubiks-cube-threejs",
+      "url": "https://github.com/dilums/rubiks-cube-threejs",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "9137013dafcb93130b62543742df619f354474d2",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "3d-munsell-color-system",
+      "url": "https://github.com/dilums/3d-munsell-color-system",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "1538a5511ad2015eb16435dc1f494cb22c326043",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "delaunay-triangulation-scenery",
+      "url": "https://github.com/dilums/delaunay-triangulation-scenery",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "c5b6d492d75112c7866b17faa0b47b0a36e91129",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "r3f-cannon-dominos",
+      "url": "https://github.com/dilums/r3f-cannon-dominos",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "781e6800188836c905de5bcf65d0572bc2af6a26",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "animated-periodic-table",
+      "url": "https://github.com/dilums/animated-periodic-table",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "4a122495afcd6bbd4b2912f63dfda541ae3f90d8",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "3d-timeline-concept",
+      "url": "https://github.com/dilums/3d-timeline-concept",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "3eade981b227aafeefb3fede7889bc41e9388b9e",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "dolphins-at-dawn",
+      "url": "https://github.com/dilums/dolphins-at-dawn",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "2dc27488eed951ddaf64438e8e248b3b94b1b649",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "van-allen-belts-auroras",
+      "url": "https://github.com/dilums/van-allen-belts-auroras",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "94fcad576ddf633c79a06d52a03cc0c4ddf50638",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "lost-at-sea",
+      "url": "https://github.com/dilums/lost-at-sea",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "1f60b21ff1c6dccaea661572f3b20e7dd9ade073",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "wildfire",
+      "url": "https://github.com/dilums/wildfire",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "b4105b75f6af5e931479c17a3a438b03f1433517",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "interactive-remix-routing",
+      "url": "https://github.com/dilums/interactive-remix-routing",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "7a42e0b4305c1e50da781430239f103de65d1c3e",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "valentines-threejs",
+      "url": "https://github.com/dilums/valentines-threejs",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "76870962797948d42ff3807069bd9faa0b4c6fbe",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "r3f-cannon-basic-objects",
+      "url": "https://github.com/dilums/r3f-cannon-basic-objects",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "9ae79bd630aad67ef4868c83ce3e263d742d706c",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "spells-and-potions",
+      "url": "https://github.com/dilums/spells-and-potions",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "0d876450a88ed2bff77ee11414b3438cf51a4761",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "perlin-noise-3d-color",
+      "url": "https://github.com/dilums/perlin-noise-3d-color",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "3c0d8a2556fa808581c98d6b10cc3ad40f442656",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "perlin-noise-3d-structure-b-w",
+      "url": "https://github.com/dilums/perlin-noise-3d-structure-b-w",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "90ec085472e44ac8e86500792eacc283a515ba94",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "musical-christmas-lights",
+      "url": "https://github.com/dilums/musical-christmas-lights",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "3c03591c6f433463284f5a6826aa4a5c695c3ad9",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "xmas-ornaments",
+      "url": "https://github.com/dilums/xmas-ornaments",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "2ebf54faa22631daf63a67d01a99739f06de65f9",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "nextjs-shadcn-dashboard",
+      "url": "https://github.com/dilums/nextjs-shadcn-dashboard",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "42cd9f39cdeb7bea10eb5d7c2b39adfeebf45316",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "ml-bytedance-animatediff-lightning",
+      "url": "https://github.com/dilums/ml-bytedance-animatediff-lightning",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "aac5462be5ff65f535569d00754e10716809e861",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "ml-bytedance-sdxl-lightning",
+      "url": "https://github.com/dilums/ml-bytedance-sdxl-lightning",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "1bef7d08c4ee3d134c1ed1e16460163656782177",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "customizable-react-dashboard-with-charts",
+      "url": "https://github.com/dilums/customizable-react-dashboard-with-charts",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "eac83918b76fe38b931a76a3e9882399663fbc0a",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "stranger-things-scrabble",
+      "url": "https://github.com/dilums/stranger-things-scrabble",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "5fef20dd66159c442b62981da9bc2d97235b906d",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "circular-monopoly-board",
+      "url": "https://github.com/dilums/circular-monopoly-board",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "dcb0770661a6fe5c02c2f9bdcf435dc0d6a3023e",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "nft-dashboard",
+      "url": "https://github.com/dilums/nft-dashboard",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "ff04d4b5479cab822118c6ca059cb03659b4762b",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "react-dashboard",
+      "url": "https://github.com/dilums/react-dashboard",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "5f0d01cf85ae83d93f42270f7e5006304a0661da",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "react-streaming-dashboard",
+      "url": "https://github.com/dilums/react-streaming-dashboard",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "1bd017fc1abf4c2670b1c684419e1d69722705de",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "santas-dashboard",
+      "url": "https://github.com/dilums/santas-dashboard",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "3f5923512f3d52e13d3d47a5547f4475afa52b46",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "let-there-be-light",
+      "url": "https://github.com/dilums/let-there-be-light",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "0c2a74841aedb9f4946d093d16227f0bf62e8805",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "perlin-canvas",
+      "url": "https://github.com/dilums/perlin-canvas",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "2fda026c587d573b22de3244358e288cb5e75e61",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "google-scrappers",
+      "url": "https://github.com/dilums/google-scrappers",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "b418bb8ccf58ac6e3a75f07f1210f39a3923f279",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "Reddit-scrapper",
+      "url": "https://github.com/dilums/Reddit-scrapper",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "1c20a2c286715499780524662f75a9ba7a471e79",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "GOT-networks",
+      "url": "https://github.com/dilums/GOT-networks",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "3b18373beddbe8704241acbd6ff46bd348047ee7",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "biometric-scanner-animation",
+      "url": "https://github.com/dilums/biometric-scanner-animation",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "71557b7fc80394f9811d3dbc2761a868b925c199",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "Monochromatic-Forest-Generator",
+      "url": "https://github.com/dilums/Monochromatic-Forest-Generator",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "1bba5dc8dd647e3d578fea3495719bba35ebf6ba",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "interactive-remix-routing-v2",
+      "url": "https://github.com/dilums/interactive-remix-routing-v2",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "5ba585816b16911c18b1bb4689757f51e3cbf850",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "spotify-misfit",
+      "url": "https://github.com/dilums/spotify-misfit",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "7e4654628ac9e65501a9aca9fa1dad1e305b3dae",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "neomorphic-candlestick-chart",
+      "url": "https://github.com/dilums/neomorphic-candlestick-chart",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "aa07435e7043f4eb587a874ae050ca777d7f1b22",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "ui-motion-text-fill-animation",
+      "url": "https://github.com/dilums/ui-motion-text-fill-animation",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "f8f043bc5ec5463729c78f9e619d2dd92938a260",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "radial-bar-chart-animated",
+      "url": "https://github.com/dilums/radial-bar-chart-animated",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "d4b679c2f242b5cd45aa573c401301076698c97f",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "share-dashboard-bento-grid",
+      "url": "https://github.com/dilums/share-dashboard-bento-grid",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "c5e48396cab3064ffd7a76fee5f10e0605bb2e0b",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "user-management-dashboard",
+      "url": "https://github.com/dilums/user-management-dashboard",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "7a1a2e2d04302ce742f4f44327be4cb248adcaf4",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "connections-dashboard-layout",
+      "url": "https://github.com/dilums/connections-dashboard-layout",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "259d7cfcf1887061e2e0c2284be0c3249f9746c6",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "ml-vikhyat-moondream",
+      "url": "https://github.com/dilums/ml-vikhyat-moondream",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "99cd2b047d35c447f625cb31bd8c68dc72f3c698",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "dashboard-for-santa",
+      "url": "https://github.com/dilums/dashboard-for-santa",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "6dcc14ffec728c3d546554e79184969f8ddefcbb",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "react-animated-barchart",
+      "url": "https://github.com/dilums/react-animated-barchart",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "f24719b4ee5910fc95a8d50698df1a74b7b8c1c8",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "aisdk-threejs-starter",
+      "url": "https://github.com/dilums/aisdk-threejs-starter",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "8b182dc5314fc622e61f262fc6bc0301bc31e2c3",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "react-vis-17",
+      "url": "https://github.com/dilums/react-vis-17",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "92e9a5a3ec421b211dc054c3c4ee4966ba9aa36a",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "octo-sniffle",
+      "url": "https://github.com/dilums/octo-sniffle",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "1b9fd8cfbf35ba1dc38a6d55ededfd104e4bace0",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "urban-umbrella",
+      "url": "https://github.com/dilums/urban-umbrella",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "c89d41bbbc0b6fa65fddd27b0e580d7c1ae03b52",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "musical-eureka",
+      "url": "https://github.com/dilums/musical-eureka",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "84f84b2ae484ced13f34a96e56b342744b0c5743",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "coin-toss",
+      "url": "https://github.com/dilums/coin-toss",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "038bb8a4e7028c1e1fe94724e821d10636c962b4",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "html-css-boilerplate",
+      "url": "https://github.com/dilums/html-css-boilerplate",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "e32544164c27587efac4e4adbf81f75020e8428a",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "card-interactions-with-gsap",
+      "url": "https://github.com/dilums/card-interactions-with-gsap",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "01cf073f003b17d5fcc4d07313c920a5658013a5",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "click-to-send",
+      "url": "https://github.com/dilums/click-to-send",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "02880fa5d86f954d343532adadc6d8c13ce164ae",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "around-the-world",
+      "url": "https://github.com/dilums/around-the-world",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "910fafc48a1d4735e72f4dc05e5f2948510ffd96",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "kinematic-creatures",
+      "url": "https://github.com/dilums/kinematic-creatures",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "5cb2408262dd271b1f9ae1746c32161ee54e07dc",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "unity",
+      "url": "https://github.com/dilums/unity",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "b114cf8d14bce3194d9267a87ccc1d02c72bc7d8",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "l-system",
+      "url": "https://github.com/dilums/l-system",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "738b6de0de79e241655b3e81aa0fdd5bdf691685",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "jack-daniels-hero-section-animation",
+      "url": "https://github.com/dilums/jack-daniels-hero-section-animation",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "c85418c6abcb57064dbb49852d14c3046eae70b1",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "mystical",
+      "url": "https://github.com/dilums/mystical",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "f78d34f1721854672412bdf2f4812648980103d7",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "vuejs-hexagon-grid",
+      "url": "https://github.com/dilums/vuejs-hexagon-grid",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "26feceac7d864b589ab8508c6f105de15181a3c7",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "randombook",
+      "url": "https://github.com/dilums/randombook",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "74658858377748a6d652018a324dc5b09daa3efc",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "random-attractors",
+      "url": "https://github.com/dilums/random-attractors",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "11d66043d1abc02f671ecbd4a1b20e01dd2ae45c",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "image-slider-ripple-effect",
+      "url": "https://github.com/dilums/image-slider-ripple-effect",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "c19cda9239f44e9f12847efed4f4c31ab29fc40c",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "music-player-neumorphic",
+      "url": "https://github.com/dilums/music-player-neumorphic",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "982ad3ddfdb067eca5625c12f9d02c38bf310b41",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "responsive-strandbeest",
+      "url": "https://github.com/dilums/responsive-strandbeest",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "4eb0e454bb4d089de4c40da21f51c4efacad4e24",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "react-state-management",
+      "url": "https://github.com/dilums/react-state-management",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "6c20abe678537dc168a2587412f920e9162213a1",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "viz-data",
+      "url": "https://github.com/dilums/viz-data",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "d8f28a4b338230050c22dc52deb80cebb3bb32aa",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "Species-distribution",
+      "url": "https://github.com/dilums/Species-distribution",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "f28eb57c3f60284d2b0fb2ce7a80ed83a586c0fa",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "huggingface-object-detecton",
+      "url": "https://github.com/dilums/huggingface-object-detecton",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "e10c4eeb78efa4a24202cff039d80d853ab4481b",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "legendary-octo-succotash",
+      "url": "https://github.com/dilums/legendary-octo-succotash",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "560e8507d7f1d91f088aa7227e0984a2cea1c162",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "react-range-sliders",
+      "url": "https://github.com/dilums/react-range-sliders",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "eb24f3a8c02732394f1f8ad9b6522c42dbf4fd3c",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "react-generative-bedroom-wall-art",
+      "url": "https://github.com/dilums/react-generative-bedroom-wall-art",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "baed16d52314ed0728fd5ae8c7b28f1930317527",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "react-shopping-layout",
+      "url": "https://github.com/dilums/react-shopping-layout",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "4f1e859095d7cb800ee0ab68611fcff27440b881",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "react-cafe-menu-layout",
+      "url": "https://github.com/dilums/react-cafe-menu-layout",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "cb286a7112ef59fb6c86835c776c483bfce6cc4c",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "nextjs-starter-with-tailwind",
+      "url": "https://github.com/dilums/nextjs-starter-with-tailwind",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "871c6fc82db7b9597f37f4e6dea7c902d01782de",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "interactive-slider-animation",
+      "url": "https://github.com/dilums/interactive-slider-animation",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "31649f6c1e0e364c921a9d7a3c9aeca730a6387b",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "cra-boilerplate-w-react-spring",
+      "url": "https://github.com/dilums/cra-boilerplate-w-react-spring",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "0d99d90bb4665c3574edef574e1ceffec4605367",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "django-basics",
+      "url": "https://github.com/dilums/django-basics",
+      "spdx": "MIT",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "898c672a0bc8d44a765c0cae84de4424e6f692ae",
+      "reuse": "allowed_with_attribution"
+    },
+    {
+      "repo": "dilums",
+      "url": "https://github.com/dilums/dilums",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "7103753b3db9dca1d491d8f267fcdd8d5dbeb13c",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "pandakeeper",
+      "url": "https://github.com/dilums/pandakeeper",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "637a80926340ed40e12529e6905b40fb6b2ce52e",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "opencv-blob-tracking",
+      "url": "https://github.com/dilums/opencv-blob-tracking",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "7ed2c410cf8465d1f649a1fb02dcb7f144fead63",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "bill-splitter-app",
+      "url": "https://github.com/dilums/bill-splitter-app",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "f1baf5e459ca92ea06713590fe1e5d651b57d8a5",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "dilums.github.io",
+      "url": "https://github.com/dilums/dilums.github.io",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "2224c4797561c0b0211d614edb4fdcbdde927aa9",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "d-reduction",
+      "url": "https://github.com/dilums/d-reduction",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "2629da3d3b83012f40b6c31dd1ad7e5ed72f6cb3",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "w2v",
+      "url": "https://github.com/dilums/w2v",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "da3241ca09c93fd8589475c74d83439b89d0ce51",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "kimi-k3-ecommerce-storefront",
+      "url": "https://github.com/dilums/kimi-k3-ecommerce-storefront",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "57bc8917e123b15d7d84f9d88876e281d1bbd6b9",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "got-chronicles",
+      "url": "https://github.com/dilums/got-chronicles",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "b88871f0b170519f104b42b2d5af05b8bc8ac87e",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "send-button-animation",
+      "url": "https://github.com/dilums/send-button-animation",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "a6a3fe17180606bebc710094ab06dea85d81bebb",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "v0-task-manager",
+      "url": "https://github.com/dilums/v0-task-manager",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "68dd48b4d2b5b733c8e0a1d6fca929d091562d84",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "v0-jira-clone",
+      "url": "https://github.com/dilums/v0-jira-clone",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "155598bdb7a81e8f3fd53d5e88c1a78a1b498562",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "v0-blog",
+      "url": "https://github.com/dilums/v0-blog",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "642aba5616bd8c0278de7f855bb137b4318ece9c",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "gemini-3-chess",
+      "url": "https://github.com/dilums/gemini-3-chess",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "26dc7642dcb05b2c3a5d7970633ff63ac92177de",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "gemini-3-smart-home-app",
+      "url": "https://github.com/dilums/gemini-3-smart-home-app",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "afb8b961c4eaa482507ec72c770afb06df49b28e",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "hexapod-robot-simulator",
+      "url": "https://github.com/dilums/hexapod-robot-simulator",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "f0e5dc24369a3c77d596eac5762e674403687373",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "update-payment-method-dialog",
+      "url": "https://github.com/dilums/update-payment-method-dialog",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "2d3365edc92fc98a62653c4d8886cf7a63e5feb8",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "share-project-dialog",
+      "url": "https://github.com/dilums/share-project-dialog",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "4ee0c36d72ac9867d331634b56b8731c9694db2e",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "pricing-section-ui",
+      "url": "https://github.com/dilums/pricing-section-ui",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "c4369a226a83b8934bfb2aec26419bfb66e09db1",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "chat-gpt-ui-redesign",
+      "url": "https://github.com/dilums/chat-gpt-ui-redesign",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "e69b05d547ebc54ca363a0897038e2c1a69388c1",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "pycharts",
+      "url": "https://github.com/dilums/pycharts",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "7da8270de3593bedde271fabd45752d4a0d26b13",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "podcast-ui",
+      "url": "https://github.com/dilums/podcast-ui",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "9d6cc4abdd7dd0db16f10d61953fac100b7b4b0d",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "lottie-animations-with-react",
+      "url": "https://github.com/dilums/lottie-animations-with-react",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "a7da3df0dd8dae91d8b10212509362d82f1595d2",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "code-sandbox-react-template",
+      "url": "https://github.com/dilums/code-sandbox-react-template",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "eac98247f33cc5f72de0e57d09f385c7396ca090",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "olivegrove",
+      "url": "https://github.com/dilums/olivegrove",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "88cc5e5bf0fdac4fc40dc0c081127ea534fb3089",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "MovieSearch",
+      "url": "https://github.com/dilums/MovieSearch",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "d652513f30679234c9d4286623f0177e5aaddbcc",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "questionnaires",
+      "url": "https://github.com/dilums/questionnaires",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "ee671643c3c17833224757db5776685f7f3babaa",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "QuestionnairesAPI",
+      "url": "https://github.com/dilums/QuestionnairesAPI",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "1445d6eb56428d4d67819879b37b7b1f0c0ea402",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "jsml",
+      "url": "https://github.com/dilums/jsml",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "3c00d1c3839c241fbd216582a3a71a2ea33045db",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "face-rec",
+      "url": "https://github.com/dilums/face-rec",
+      "spdx": "Unknown",
+      "verified": false,
+      "verified_at": "2026-12-03",
+      "latest_commit": "904bd507dd3c2975da80f5899bf92d0dec9c0149",
+      "reuse": "reference_only"
+    },
+    {
+      "repo": "awesome-remix",
+      "url": "https://github.com/dilums/awesome-remix",
+      "spdx": "CC0-1.0",
+      "verified": true,
+      "verified_at": "2026-12-03",
+      "latest_commit": "0284f632b3c74192a823a70a4ddec0ada32653bc",
+      "reuse": "reference_only"
+    }
+  ]
+}
