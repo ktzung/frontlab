@@ -896,6 +896,108 @@
           <text class="fl-cap" x="240" y="304" text-anchor="middle">Tốc độ dài không đổi, hướng vận tốc luôn đổi.</text>
         </svg>`;
       }
+    },
+    irrigate: {
+      label: "Mô phỏng vòng nước tưới",
+      def: { ETo: 5, Kc: 1, Q: 20 },
+      inputs: [
+        { k: "ETo", label: "Nhu cầu bay hơi ETo", min: 3, max: 8, step: 0.5, fmt: (v) => flowFixed(v, 1) + " mm/ngày" },
+        { k: "Kc", label: "Hệ số cây trồng Kc", min: 0.6, max: 1.2, step: 0.1, fmt: (v) => flowFixed(v, 1) },
+        { k: "Q", label: "Lưu lượng bơm Q", min: 10, max: 60, step: 5, fmt: (v) => fmt(v, 0) + " m³/h" }
+      ],
+      outs: [
+        { k: "etc", label: "Nước cây cần Kc·ETo", get: (c) => flowFixed(c.Kc * c.ETo, 1) + " mm/ngày" },
+        { k: "vol", label: "Nước cho 1 ha", get: (c) => fmt(c.Kc * c.ETo * 10, 0) + " m³/ngày" },
+        { k: "plant", label: "Lít mỗi cây (4 cây/m²)", get: (c) => flowFixed(c.Kc * c.ETo / 4, 1) + " L" },
+        { k: "time", label: "Thời gian tưới 1 ha", get: (c) => flowFixed(c.Kc * c.ETo * 10 / c.Q, 1) + " giờ" }
+      ],
+      loop: [[80, 260], [340, 260], [340, 120], [340, 50], [80, 50]],
+      speed: (c) => 30 + 70 * Math.min(1, c.Kc * c.ETo / 8),
+      nodeClass: "fl-water",
+      paint() {
+        return `<svg viewBox="0 0 480 320" role="img" aria-label="Vòng nước tưới: nước từ nguồn qua vùng rễ, lên lá thoát hơi rồi thành mưa quay về nguồn">
+          <polyline class="fl-net" points="80,260 340,260 340,120 340,50 80,50 80,260"/>
+          <g class="fl-parts"></g>
+          <rect class="fl-node" x="26" y="236" width="108" height="48" rx="10"/>
+          <text class="fl-strong" x="80" y="265" text-anchor="middle">Nguồn nước</text>
+          <rect class="fl-node" x="276" y="236" width="128" height="48" rx="10"/>
+          <text class="fl-strong" x="340" y="265" text-anchor="middle">Vùng rễ</text>
+          <path class="fl-stem" d="M340 236 V120"/>
+          <ellipse class="fl-leaf" cx="310" cy="132" rx="24" ry="12"/>
+          <ellipse class="fl-leaf" cx="370" cy="152" rx="24" ry="12"/>
+          <text class="fl-strong" x="404" y="124" text-anchor="middle">Lá</text>
+          <ellipse class="fl-node" cx="340" cy="52" rx="46" ry="22"/>
+          <text class="fl-strong" x="340" y="57" text-anchor="middle">Mây, mưa</text>
+          <text class="fl-cap" x="92" y="120" text-anchor="middle">mưa</text>
+          <text class="fl-cap" x="205" y="286" text-anchor="middle">nước tưới</text>
+          <text class="fl-cap" x="240" y="312" text-anchor="middle">Nước đi từ nguồn tới rễ, lên lá thoát hơi rồi quay lại nguồn</text>
+        </svg>`;
+      }
+    },
+    recycle: {
+      label: "Mô phỏng vòng đời vật liệu",
+      def: { C: 60, R: 70 },
+      inputs: [
+        { k: "C", label: "Tỉ lệ thu gom", min: 0, max: 100, step: 5, fmt: (v) => fmt(v, 0) + "%" },
+        { k: "R", label: "Tỉ lệ tái chế trong phần thu gom", min: 0, max: 100, step: 5, fmt: (v) => fmt(v, 0) + "%" }
+      ],
+      outs: [
+        { k: "rec", label: "Nguyên liệu tái chế C·R", get: (c) => fmt(c.C * c.R / 100, 0) + "%" },
+        { k: "new", label: "Nguyên liệu mới phải khai thác", get: (c) => fmt(100 - c.C * c.R / 100, 0) + "%" },
+        { k: "lost", label: "Thất thoát ra bãi chôn hoặc lò đốt", get: (c) => fmt(100 - c.C * c.R / 100, 0) + "%" },
+        { k: "col", label: "Đã thu gom", get: (c) => fmt(c.C, 0) + "%" }
+      ],
+      loop: [[90, 80], [390, 80], [426, 200], [240, 280], [40, 200]],
+      speed: (c) => 25 + 85 * Math.min(1, c.C * c.R / 10000),
+      paint() {
+        const chip = (x, y, t, w) => `<rect class="fl-node" x="${x - w / 2}" y="${y - 19}" width="${w}" height="38" rx="10"/><text class="fl-strong" x="${x}" y="${y + 5}" text-anchor="middle">${t}</text>`;
+        return `<svg viewBox="0 0 480 320" role="img" aria-label="Vòng đời vật liệu khép kín từ khai thác, sản xuất, tiêu dùng, thu gom tới tái chế">
+          <polyline class="fl-wire" points="90,80 390,80 426,200 240,280 40,200 90,80"/>
+          <g class="fl-parts"></g>
+          ${chip(90, 80, "Khai thác", 104)}
+          ${chip(390, 80, "Sản xuất", 96)}
+          ${chip(426, 200, "Tiêu dùng", 92)}
+          ${chip(240, 280, "Thu gom", 92)}
+          ${chip(40, 200, "Tái chế", 88)}
+          <text class="fl-cap" x="240" y="312" text-anchor="middle">Vòng càng kín, càng ít nguyên liệu mới phải khai thác</text>
+        </svg>`;
+      }
+    },
+    ions: {
+      label: "Mô phỏng dung dịch và pH",
+      def: { Ca: 0.1, Va: 1, Cb: 0.1 },
+      inputs: [
+        { k: "Ca", label: "Nồng độ axit Ca", min: 0.01, max: 0.5, step: 0.01, fmt: (v) => flowFixed(v, 2) + " M" },
+        { k: "Va", label: "Thể tích axit Va", min: 0.1, max: 1, step: 0.1, fmt: (v) => flowFixed(v, 1) + " L" },
+        { k: "Cb", label: "Nồng độ bazơ Cb (1 L)", min: 0.01, max: 0.5, step: 0.01, fmt: (v) => flowFixed(v, 2) + " M" }
+      ],
+      outs: [
+        { k: "nh", label: "Số mol H+", get: (c) => flowFixed(c.Ca * c.Va, 3) + " mol" },
+        { k: "noh", label: "Số mol OH−", get: (c) => flowFixed(c.Cb, 3) + " mol" },
+        { k: "ex", label: "Chất còn dư", get: (c) => { const d = c.Ca * c.Va - c.Cb; return Math.abs(d) < 0.0005 ? "vừa đủ" : flowFixed(Math.abs(d), 3) + " mol " + (d > 0 ? "H+" : "OH−"); } },
+        { k: "ph", label: "pH sau khi trộn", get: (c) => { const d = c.Ca * c.Va - c.Cb, V = c.Va + 1; if (Math.abs(d) < 1e-9) return "7,00"; const h = d > 0 ? d / V : 1e-14 / (-d / V); return flowFixed(-Math.log10(h), 2); } }
+      ],
+      loop: ringPath(240, 175, 80, 60),
+      speed: (c) => 30 + 60 * Math.min(1, (c.Ca * c.Va + c.Cb) / 0.2),
+      nodeClass: "fl-ion",
+      sync(stage, c) {
+        const d = c.Ca * c.Va - c.Cb;
+        const col = Math.abs(d) < 0.0005 ? "var(--a)" : d > 0 ? "#d64545" : "#2b6cb0";
+        stage.style.setProperty("--ion", col);
+      },
+      paint() {
+        return `<svg viewBox="0 0 480 320" role="img" aria-label="Cốc dung dịch có các ion chuyển động, màu chấm đổi theo chất còn dư">
+          <rect class="fl-solution" x="120" y="70" width="240" height="210" rx="12"/>
+          <circle class="fl-track" cx="240" cy="175" r="80"/>
+          <g class="fl-parts"></g>
+          <path class="fl-beaker" d="M110 58 V262 q0 18 18 18 H352 q18 0 18 -18 V58"/>
+          <rect class="fl-node" x="50" y="26" width="92" height="30" rx="8"/>
+          <text class="fl-strong" x="96" y="46" text-anchor="middle">Axit</text>
+          <rect class="fl-node" x="338" y="26" width="92" height="30" rx="8"/>
+          <text class="fl-strong" x="384" y="46" text-anchor="middle">Bazơ</text>
+          <text class="fl-cap" x="240" y="312" text-anchor="middle">Ion chuyển động trong dung dịch; màu chấm đổi theo chất còn dư</text>
+        </svg>`;
+      }
     }
   };
 
