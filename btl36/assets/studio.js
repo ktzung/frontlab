@@ -998,6 +998,113 @@
           <text class="fl-cap" x="240" y="312" text-anchor="middle">Ion chuyển động trong dung dịch; màu chấm đổi theo chất còn dư</text>
         </svg>`;
       }
+    },
+    trophic: {
+      label: "Mô phỏng dòng năng lượng qua các bậc dinh dưỡng",
+      def: { GPP: 1000, e: 10 },
+      inputs: [
+        { k: "GPP", label: "Năng lượng thực vật GPP", min: 500, max: 3000, step: 500, fmt: (v) => fmt(v, 0) + " kcal" },
+        { k: "e", label: "Hiệu suất chuyển hóa e", min: 5, max: 20, step: 1, fmt: (v) => fmt(v, 0) + "%" }
+      ],
+      outs: [
+        { k: "prod", label: "Năng lượng thực vật", get: (c) => fmt(c.GPP, 0) + " kcal" },
+        { k: "herb", label: "Bậc tiêu thụ 2 nhận được", get: (c) => flowFixed(c.GPP * c.e / 100, 1) + " kcal" },
+        { k: "carn", label: "Bậc tiêu thụ 3 nhận được", get: (c) => flowFixed(c.GPP * c.e * c.e / 10000, 1) + " kcal" },
+        { k: "heat", label: "Năng lượng thất thoát", get: (c) => flowFixed(100 - Math.pow(c.e / 100, 2) * 100, 1) + " %" }
+      ],
+      loop: [[100, 220], [380, 220], [380, 90], [100, 90]],
+      speed: (c) => 30 + 70 * Math.min(1, c.GPP / 3000),
+      paint() {
+        const chip = (x, y, t, w) => `<rect class="fl-node" x="${x - w / 2}" y="${y - 18}" width="${w}" height="36" rx="10"/><text class="fl-strong" x="${x}" y="${y + 5}" text-anchor="middle">${t}</text>`;
+        return `<svg viewBox="0 0 480 320" role="img" aria-label="Dòng năng lượng qua sinh vật sản xuất, tiêu thụ bậc 2, bậc 3 và sinh vật phân giải">
+          <polyline class="fl-wire" points="100,220 380,220 380,90 100,90 100,220"/>
+          <g class="fl-parts"></g>
+          ${chip(100, 220, "Sản xuất", 96)}
+          ${chip(380, 220, "Tiêu thụ bậc 2", 116)}
+          ${chip(380, 90, "Tiêu thụ bậc 3", 116)}
+          ${chip(100, 90, "Phân giải", 96)}
+          <circle class="fl-sun" cx="52" cy="48" r="16"/>
+          <text class="fl-cap" x="76" y="52" text-anchor="start">Mặt trời</text>
+          <path class="fl-stem" d="M58 196 V158"/>
+          <ellipse class="fl-leaf" cx="44" cy="164" rx="14" ry="7"/>
+          <ellipse class="fl-leaf" cx="72" cy="176" rx="14" ry="7"/>
+          <path class="fl-heat" d="M206 178 q12 -16 24 0 t24 0 t24 0"/>
+          <path class="fl-heat" d="M214 194 q10 -12 20 0 t20 0"/>
+          <text class="fl-cap" x="240" y="152" text-anchor="middle">Nhiệt thất thoát</text>
+          <text class="fl-cap" x="240" y="296" text-anchor="middle">Mỗi bậc chỉ giữ lại một phần năng lượng, phần lớn thành nhiệt.</text>
+          <text class="fl-cap" x="240" y="312" text-anchor="middle">Vật chất được phân giải trả về đất cho sinh vật sản xuất.</text>
+        </svg>`;
+      }
+    },
+    incident: {
+      label: "Mô phỏng chu trình ứng phó sự cố",
+      def: { det: 6, con: 4, rec: 8 },
+      inputs: [
+        { k: "det", label: "Thời gian phát hiện", min: 1, max: 48, step: 1, fmt: (v) => fmt(v, 0) + " giờ" },
+        { k: "con", label: "Thời gian ngăn chặn", min: 1, max: 24, step: 1, fmt: (v) => fmt(v, 0) + " giờ" },
+        { k: "rec", label: "Thời gian khôi phục", min: 1, max: 72, step: 1, fmt: (v) => fmt(v, 0) + " giờ" }
+      ],
+      outs: [
+        { k: "detect", label: "Thời gian phát hiện", get: (c) => fmt(c.det, 0) + " giờ" },
+        { k: "handle", label: "Ngăn chặn và khôi phục", get: (c) => fmt(c.con + c.rec, 0) + " giờ" },
+        { k: "down", label: "Tổng thời gian gián đoạn", get: (c) => fmt(c.det + c.con + c.rec, 0) + " giờ" },
+        { k: "cost", label: "Chi phí với 50 triệu/giờ", get: (c) => fmt((c.det + c.con + c.rec) * 50, 0) + " triệu đồng" }
+      ],
+      loop: [[90, 230], [250, 230], [410, 230], [410, 90], [250, 90], [90, 90]],
+      speed: (c) => 30 + 70 * Math.min(1, (c.det + c.con + c.rec) / 72),
+      nodeClass: "fl-risk",
+      paint() {
+        const chip = (x, y, t, w) => `<rect class="fl-node" x="${x - w / 2}" y="${y - 18}" width="${w}" height="36" rx="10"/><text class="fl-strong" x="${x}" y="${y + 5}" text-anchor="middle">${t}</text>`;
+        return `<svg viewBox="0 0 480 320" role="img" aria-label="Chu trình ứng phó sự cố gồm chuẩn bị, phát hiện, ngăn chặn, xử lý, khôi phục và bài học">
+          <polyline class="fl-wire" points="90,230 250,230 410,230 410,90 250,90 90,90 90,230"/>
+          <g class="fl-parts"></g>
+          ${chip(90, 230, "Chuẩn bị", 90)}
+          ${chip(250, 230, "Phát hiện", 96)}
+          ${chip(410, 230, "Ngăn chặn", 100)}
+          ${chip(410, 90, "Xử lý", 84)}
+          ${chip(250, 90, "Khôi phục", 98)}
+          ${chip(90, 90, "Bài học", 88)}
+          <circle class="fl-node" cx="240" cy="160" r="34"/>
+          <text class="fl-strong" x="240" y="157" text-anchor="middle">Sự cố</text>
+          <text class="fl-cap" x="240" y="174" text-anchor="middle">lặp lại</text>
+          <text class="fl-cap" x="240" y="296" text-anchor="middle">Sau bài học, quay về chuẩn bị để lần sau phát hiện nhanh hơn.</text>
+          <text class="fl-cap" x="240" y="312" text-anchor="middle">Thời gian phát hiện và khôi phục quyết định chi phí gián đoạn.</text>
+        </svg>`;
+      }
+    },
+    banking: {
+      label: "Mô phỏng dòng tiền qua ngân hàng",
+      def: { D: 1000, r: 10 },
+      inputs: [
+        { k: "D", label: "Tiền gửi ban đầu (triệu đồng)", min: 100, max: 2000, step: 100, fmt: (v) => fmt(v, 0) + " triệu" },
+        { k: "r", label: "Tỉ lệ dự trữ bắt buộc", min: 5, max: 25, step: 1, fmt: (v) => fmt(v, 0) + "%" }
+      ],
+      outs: [
+        { k: "res", label: "Dự trữ giữ lại", get: (c) => fmt(c.D * c.r / 100, 0) + " triệu" },
+        { k: "loan", label: "Khoản cho vay được tạo", get: (c) => fmt(c.D * (1 - c.r / 100), 0) + " triệu" },
+        { k: "mult", label: "Số nhân tiền 1/r", get: (c) => flowFixed(100 / c.r, 1) + " lần" },
+        { k: "total", label: "Tổng tiền gửi tối đa", get: (c) => fmt(c.D * 100 / c.r, 0) + " triệu" }
+      ],
+      loop: [[90, 230], [250, 230], [410, 230], [410, 90], [90, 90]],
+      speed: (c) => 30 + 70 * Math.min(1, c.D / 2000),
+      paint() {
+        const chip = (x, y, t, w) => `<rect class="fl-node" x="${x - w / 2}" y="${y - 18}" width="${w}" height="36" rx="10"/><text class="fl-strong" x="${x}" y="${y + 5}" text-anchor="middle">${t}</text>`;
+        return `<svg viewBox="0 0 480 320" role="img" aria-label="Dòng tiền từ người gửi qua ngân hàng, người vay, doanh nghiệp và thu nhập rồi quay lại người gửi">
+          <polyline class="fl-wire" points="90,230 250,230 410,230 410,90 90,90 90,230"/>
+          <g class="fl-parts"></g>
+          ${chip(90, 230, "Người gửi", 96)}
+          ${chip(250, 230, "Ngân hàng", 96)}
+          ${chip(410, 230, "Người vay", 96)}
+          ${chip(410, 90, "Doanh nghiệp", 108)}
+          ${chip(90, 90, "Thu nhập", 96)}
+          <path class="fl-node" d="M176 190 h128 v-50 h-128 z"/>
+          <path class="fl-node" d="M164 140 h152 l-18 -22 h-116 z"/>
+          <text class="fl-strong" x="240" y="172" text-anchor="middle">Ngân hàng</text>
+          <text class="fl-cap" x="240" y="188" text-anchor="middle">giữ dự trữ, cho vay phần còn lại</text>
+          <text class="fl-cap" x="240" y="296" text-anchor="middle">Tiền gửi thành khoản vay, chi tiêu thành thu nhập rồi gửi lại.</text>
+          <text class="fl-cap" x="240" y="312" text-anchor="middle">Dự trữ bắt buộc càng cao thì số nhân tiền càng nhỏ.</text>
+        </svg>`;
+      }
     }
   };
 
